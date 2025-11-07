@@ -1,0 +1,1471 @@
+id,texto,etiqueta,origen,longitud
+1,"Mi abuelo se cayó, creo q se rompió la cadera.",ambulancia,simulado,9
+2,Sale mucho humo de la ventana del 5to piso.,bomberos,simulado,10
+3,"Me acaban de robar el celular, el tipo corrió pa'lla.",policia,simulado,11
+4,"Un choque horrible en la regional, están bloqueados los dos carriles.",transito,simulado,12
+5,"Hola, cómo vas? Ya saliste del trabajo?",ninguno,simulado,7
+6,"Hay una chica desmayada en el metro, no reacciona.",ambulancia,simulado,9
+7,Huele horrible a gas en todo el edificio.,bomberos,simulado,8
+8,Se están peleando dos hombres con cuchillos en la plaza.,policia,simulado,11
+9,"El semáforo de la 33 no sirve, hay un caos.",transito,simulado,11
+10,Qué vamos a almorzar hoy? tengo hambre.,ninguno,simulado,7
+11,"Creo que le está dando un infarto a mi vecino, dolor en el pecho.",ambulancia,simulado,13
+12,Se escuchó una explosión fuerte en la fábrica.,bomberos,simulado,8
+13,"Música a todo volumen y gritos en la casa de al lado, no dejan dormir.",policia,simulado,16
+14,"Qué trancón tan berraco, no se mueve nada.",transito,simulado,8
+15,"Empezó a llover durísimo, mejor me espero.",ninguno,simulado,7
+16,Necesito una ambulancia rápido!! en la calle 10.,ambulancia,simulado,8
+17,Se está quemando un carro en la autopista.,bomberos,simulado,8
+18,Un man me está amenazando en la puerta.,policia,simulado,8
+19,Una moto se estrelló contra un bus.,transito,simulado,7
+20,No te olvides de comprar leche y pan.,ninguno,simulado,7
+21,"No puede respirar, se está ahogando.",ambulancia,simulado,6
+22,¡Fuego! ¡fuego! en la cocina.,bomberos,simulado,5
+23,Hay alguien sospechoso rondando los carros.,policia,simulado,6
+24,Se cayó un árbol y tapó la vía a las palmas.,transito,simulado,11
+25,"Estoy llegando, dame 5 minuticos.",ninguno,simulado,5
+26,"Se cortó feo con un vidrio, no para de sangrar.",ambulancia,simulado,9
+27,El detector de humo no para de sonar.,bomberos,simulado,7
+28,"Escuché disparos cerca, como 3 o 4.",policia,simulado,7
+29,"Hay un reguero de aceite en la curva, q peligro.",transito,simulado,10
+30,Mañana tengo cita con el dentista.,ninguno,simulado,6
+31,Tiene fiebre muy alta y está convulsionando.,ambulancia,simulado,7
+32,Un poste de luz se cayó y está echando chispas.,bomberos,simulado,11
+33,Intentaron meterse a la casa por la ventana.,policia,simulado,8
+34,"Un bus varado en pleno puente, no hay paso.",transito,simulado,10
+35,El ascensor está en mantenimiento.,ninguno,simulado,5
+36,Está inconsciente pero respira.,ambulancia,simulado,4
+37,"Dejaron la llave del gas abierta, huele mucho.",bomberos,simulado,8
+38,Rompieron los vidrios del local de la esquina.,policia,simulado,8
+39,"El de adelante va haciendo zig zag, creo que está borracho.",transito,simulado,12
+40,Se me quedaron las llaves dentro del carro.,ninguno,simulado,8
+41,Una señora se desmayó en la fila del banco.,ambulancia,simulado,9
+42,"Hay un gato atrapado en el árbol, no puede bajar.",bomberos,simulado,10
+43,"Hay una riña en el bar, están tirando botellas.",policia,simulado,10
+44,Todos los semáforos de la avenida están intermitentes.,transito,simulado,8
+45,Viste el partido de anoche? Qué robo.,ninguno,simulado,7
+46,"Se tomó un tarro de pastillas, vengan ya!",ambulancia,simulado,8
+47,Algo explotó en el transformador de la cuadra.,bomberos,simulado,8
+48,Un tipo extraño está siguiendo a mi amiga.,policia,simulado,8
+49,"Un ciclista fue atropellado, está en el piso.",transito,simulado,8
+50,Compré los tiquetes para el viernes.,ninguno,simulado,6
+51,"Se cayó de las escaleras, le duele mucho la espalda.",ambulancia,simulado,9
+52,"El edificio de al lado está ardiendo, las llamas son altísimas.",bomberos,simulado,10
+53,Hay un tipo con un bate rompiendo los vidrios de los carros.,policia,simulado,13
+54,"Un camión se volcó en la glorieta, está regando todo.",transito,simulado,10
+55,Te llamo más tarde que estoy en una reunión.,ninguno,simulado,9
+56,"Mi papá no respira bien, está muy pálido.",ambulancia,simulado,8
+57,Hay un olor a cable quemado muy fuerte en el sótano.,bomberos,simulado,11
+58,Acabo de ver a alguien saltando la reja de mi vecino.,policia,simulado,11
+59,"Están arreglando la calle y no avisaron, qué taco.",transito,simulado,9
+60,El perro se comió la tarea.,ninguno,simulado,6
+61,"Muchacho convulsionando en el parque, ayudaaa.",ambulancia,simulado,6
+62,El incendio del bosque se está acercando a las casas.,bomberos,simulado,10
+63,Me están persiguiendo dos tipos en una moto.,policia,simulado,8
+64,Se robaron una alcantarilla y los carros caen ahí.,transito,simulado,9
+65,¿Qué serie me recomiendas ver este finde?,ninguno,simulado,7
+66,"Le dio una reacción alérgica, se le hinchó la cara.",ambulancia,simulado,10
+67,Siento un olor a gas pero no sé de dónde viene.,bomberos,simulado,11
+68,"Ese man le pegó a una señora, qué abuso.",policia,simulado,9
+69,"Hubo un derrumbe en la vía, está todo tapado.",transito,simulado,9
+70,"Voy a poner una lavadora, necesitas algo?",ninguno,simulado,7
+71,"Está sangrando por la cabeza, se golpeó muy duro.",ambulancia,simulado,9
+72,El transformador botó chispas y ahora no hay luz.,bomberos,simulado,9
+73,Están vendiendo droga en la esquina sin pena.,policia,simulado,8
+74,"El puente se está moviendo mucho, q susto.",transito,simulado,8
+75,"Pásame la sal, porfa.",ninguno,simulado,4
+76,"Mi hermana es diabética y se le bajó el azúcar, está temblando.",ambulancia,simulado,12
+77,Hay humo saliendo del aire acondicionado.,bomberos,simulado,6
+78,Un grupo de encapuchados está bloqueando la avenida.,policia,simulado,8
+79,Accidente de 3 carros en la autopista norte.,transito,simulado,8
+80,Se me olvidó pagar el internet.,ninguno,simulado,6
+81,"Creo que comió algo envenenado, no para de vomitar.",ambulancia,simulado,9
+82,Una explosión en el laboratorio de química de la U.,bomberos,simulado,10
+83,Están forzando la chapa de mi puerta.,policia,simulado,7
+84,El semáforo lleva 10 minutos en rojo.,transito,simulado,7
+85,El gato no aparece desde ayer.,ninguno,simulado,6
+86,Se atragantó con un pedazo de carne.,ambulancia,simulado,7
+87,Se está incendiando un lote baldío lleno de basura.,bomberos,simulado,9
+88,Me llegó un mensaje de texto amenazante.,policia,simulado,7
+89,Una tractomula se quedó sin frenos bajando.,transito,simulado,7
+90,Tengo que ir a la tienda por huevos.,ninguno,simulado,7
+91,Un niño se cayó del segundo piso.,ambulancia,simulado,7
+92,La alarma de incendios del centro comercial está sonando.,bomberos,simulado,9
+93,"Mi ex pareja está golpeando la puerta, tengo miedo.",policia,simulado,9
+94,Un taxi y una moto chocaron feo.,transito,simulado,7
+95,¿A qué hora nos vemos mañana?,ninguno,simulado,6
+96,Se clavó un cuchillo en la mano cocinando.,ambulancia,simulado,8
+97,Se reventó una tubería de gas en la construcción.,bomberos,simulado,9
+98,Están haciendo piques ilegales en la autopista.,policia,simulado,7
+99,La vía al aeropuerto está cerradísima.,transito,simulado,6
+100,"Ya casi es viernes, qué alivio.",ninguno,simulado,6
+101,Perdió el conocimiento después del golpe.,ambulancia,simulado,6
+102,La freidora de aire empezó a echar humo negro.,bomberos,simulado,9
+103,"Hay vandalismo en el parque, están dañando todo.",policia,simulado,8
+104,Un hueco gigante en la mitad de la calle.,transito,simulado,9
+105,Feliz cumpleaños! q cumplas muchos más.,ninguno,simulado,6
+106,"Dolor agudo en el pecho, no puedo respirar.",ambulancia,simulado,8
+107,Se prendió un árbol por un rayo.,bomberos,simulado,7
+108,Escuché a mi vecina gritar 'auxilio'.,policia,simulado,6
+109,El conductor del bus no quiere abrir la puerta.,transito,simulado,9
+110,Me encanta esta canción.,ninguno,simulado,4
+111,Se acaba de desmayar un señor en la misa.,ambulancia,simulado,9
+112,La veladora se cayó y está quemando la cortina.,bomberos,simulado,9
+113,Están graffiteando la pared de la iglesia.,policia,simulado,7
+114,Se le estalló una llanta a un carro en movimiento.,transito,simulado,10
+115,El clima ha estado muy loco últimamente.,ninguno,simulado,7
+116,"Porfa vengan, mi mamá está en el piso y no se mueve.",ambulancia,simulado,12
+117,Dejaron una fogata prendida en el parque y se extendió.,bomberos,simulado,11
+118,Dos borrachos se están dando puños en la tienda.,policia,simulado,9
+119,El bus se varó y está generando un trancón horrible.,transito,simulado,10
+120,Qué pereza tener que madrugar mañana.,ninguno,simulado,6
+121,Se electrocutó con un cable pelado.,ambulancia,simulado,6
+122,"La estufa como que tiene una fuga, huele mucho.",bomberos,simulado,9
+123,"Me están estafando por teléfono, me piden plata.",policia,simulado,8
+124,Hay caballos sueltos en la autopista.,transito,simulado,6
+125,Recordá sacar la basura.,ninguno,simulado,4
+126,"Mi hijo se cayó de la bicicleta, creo que se partió el brazo.",ambulancia,simulado,14
+127,El restaurante de la esquina se está quemando.,bomberos,simulado,8
+128,Un hombre le está pegando a un perro en la calle.,policia,simulado,11
+129,Se cruzó un semáforo en rojo y casi me estrella.,transito,simulado,10
+130,Me quedé sin batería en el cel.,ninguno,simulado,7
+131,Está muy mareado y no puede ver bien.,ambulancia,simulado,8
+132,Un corto circuito en el poste de la luz.,bomberos,simulado,9
+133,Se metieron a robar a la panadería.,policia,simulado,7
+134,"La calle está inundada, no se puede pasar.",transito,simulado,8
+135,"Voy a pedir una pizza, quieres?",ninguno,simulado,6
+136,"Tiene un corte profundo en la pierna, hay mucha sangre.",ambulancia,simulado,10
+137,Salió una llamarada del motor del carro.,bomberos,simulado,8
+138,Un tipo me está acosando en el bus.,policia,simulado,8
+139,El túnel está cerrado por un accidente.,transito,simulado,7
+140,Qué buena estuvo la película de anoche.,ninguno,simulado,7
+141,Se resbaló en la ducha y no se puede parar.,ambulancia,simulado,10
+142,Hay un incendio en la montaña.,bomberos,simulado,6
+143,Están tratando de abrir mi carro.,policia,simulado,6
+144,Un peatón fue atropellado por una bicicleta.,transito,simulado,7
+145,No encuentro mis llaves por ningún lado.,ninguno,simulado,7
+146,"Le picó una abeja y es alérgico, se está hinchando.",ambulancia,simulado,10
+147,Están quemando llantas en la protesta.,bomberos,simulado,6
+148,Hay una maleta abandonada en la estación.,policia,simulado,7
+149,Un carro se fue al río.,transito,simulado,6
+150,"Hoy juega mi equipo, ojalá ganen.",ninguno,simulado,6
+151,"Un señor se cayó y no se mueve, parece grave",ambulancia,simulado,10
+152,Alguien se desmayó en la estación del metro,ambulancia,simulado,9
+153,"Hay una persona tirada en la acera, no respira",ambulancia,simulado,10
+154,"Niño con fiebre muy alta, ayuda urgente",ambulancia,simulado,8
+155,Una señora se siente mareada en el supermercado,ambulancia,simulado,9
+156,Chocó una moto y el conductor está sangrando,ambulancia,simulado,9
+157,Alguien grita del dolor en la esquina del parque,ambulancia,simulado,10
+158,Persona con convulsiones frente al banco,ambulancia,simulado,7
+159,Se escuchan gritos pidiendo ayuda médica,ambulancia,simulado,7
+160,Una mujer embarazada se cayó en el bus,ambulancia,simulado,9
+161,Parece que un señor se desmayó en la fila del banco,ambulancia,simulado,11
+162,"Mi vecino no despierta, respira muy despacio",ambulancia,simulado,9
+163,"Tipo con dolor fuerte en el pecho, no puede hablar",ambulancia,simulado,10
+164,"Se cayó del tercer piso, mucha sangre",ambulancia,simulado,8
+165,Anciano con dificultad pa’ respirar,ambulancia,simulado,6
+166,Una persona perdió el conocimiento en la cancha,ambulancia,simulado,9
+167,Se escuchan gritos de auxilio desde un carro,ambulancia,simulado,8
+168,Un niño se golpeó la cabeza y sangra,ambulancia,simulado,8
+169,La señora del puesto 5 se descompuso,ambulancia,simulado,7
+170,"Llamen ambulancia, hay un herido en la esquina",ambulancia,simulado,8
+171,"Persona tirada junto al bus, no se mueve",ambulancia,simulado,8
+172,Chocaron dos bicis y uno quedó inconsciente,ambulancia,simulado,8
+173,"Parece infarto, hombre se agarra el pecho",ambulancia,simulado,7
+174,Muchacho con brazo roto en la cancha,ambulancia,simulado,7
+175,Alguien grita que le duele el estómago muy fuerte,ambulancia,simulado,9
+176,Una señora se cayó de la moto,ambulancia,simulado,7
+177,Persona desmayada en la parada del bus,ambulancia,simulado,7
+178,Piden paramédicos en el centro comercial,ambulancia,simulado,6
+179,"Un hombre se está desangrando, urgente",ambulancia,simulado,6
+180,Una chica se cortó con vidrio y sangra mucho,ambulancia,simulado,8
+181,"Niño con ataque de asma, no respira bien",ambulancia,simulado,8
+182,En la plaza alguien se desvaneció de repente,ambulancia,simulado,8
+183,Persona inconsciente dentro de un carro,ambulancia,simulado,6
+184,Se escucha ‘llamen ambulancia’ desde el parque,ambulancia,simulado,7
+185,Una señora se desmayó en la fila del cajero,ambulancia,simulado,9
+186,Un ciclista se cayó fuerte y quedó tirado,ambulancia,simulado,8
+187,Herido en la esquina del colegio,ambulancia,simulado,6
+188,Tipo con la pierna fracturada en la vía,ambulancia,simulado,7
+189,Una chica está temblando y no responde,ambulancia,simulado,7
+190,Persona con herida abierta pide ayuda,ambulancia,simulado,6
+191,Alguien cayó al suelo y no respira,ambulancia,simulado,6
+192,Una mujer grita que le duele el pecho,ambulancia,simulado,7
+193,Un joven está sangrando de la cabeza,ambulancia,simulado,7
+194,Parece desmayo en la estación,ambulancia,simulado,5
+195,Se escuchan gritos de dolor cerca del parque,ambulancia,simulado,8
+196,Hay un señor con golpe en la cabeza,ambulancia,simulado,7
+197,Chocaron y uno está muy mal,ambulancia,simulado,6
+198,Se necesita ayuda médica en la esquina del bar,ambulancia,simulado,9
+199,Persona tirada en la calle mojada,ambulancia,simulado,6
+200,Mujer embarazada se siente mal en la tienda,ambulancia,simulado,8
+201,Hombre inconsciente frente a la panadería,ambulancia,simulado,7
+202,Una niña se cayó y no deja de llorar,ambulancia,simulado,8
+203,Anciano se tropezó y no puede levantarse,ambulancia,simulado,8
+204,Parece que se tragó algo y no puede respirar,ambulancia,simulado,9
+205,Se desmayó en la fila del cine,ambulancia,simulado,6
+206,Un tipo tiene la mano cortada,ambulancia,simulado,6
+207,Muchacho con ataque en la cancha,ambulancia,simulado,6
+208,Se escucha que alguien se accidentó,ambulancia,simulado,6
+209,Una mujer perdió el conocimiento,ambulancia,simulado,5
+210,Persona herida pide auxilio en la plaza,ambulancia,simulado,7
+211,Se está incendiando una casa cerca del parque,bomberos,simulado,8
+212,Sale humo del apartamento del segundo piso,bomberos,simulado,8
+213,Huele a gas en todo el edificio,bomberos,simulado,6
+214,Explosión fuerte en el taller de motos,bomberos,simulado,7
+215,Auto ardiendo en plena avenida,bomberos,simulado,6
+216,Casa con fuego en el techo,bomberos,simulado,5
+217,Hay chispas saliendo del poste,bomberos,simulado,6
+218,Tienda quemándose al lado del parque,bomberos,simulado,6
+219,Se siente olor a humo en el pasillo,bomberos,simulado,7
+220,Fogata se salió de control en el campo,bomberos,simulado,8
+221,Explosión en la cocina del restaurante,bomberos,simulado,7
+222,Se quema el basurero del barrio,bomberos,simulado,6
+223,Un carro explotó y hay llamas,bomberos,simulado,6
+224,Olor fuerte a gas en la esquina del banco,bomberos,simulado,8
+225,Salen llamas del taller mecánico,bomberos,simulado,6
+226,Incendio en bodega del centro,bomberos,simulado,5
+227,Vecinos gritan que hay fuego en la casa,bomberos,simulado,8
+228,Fuego en el monte detrás de la escuela,bomberos,simulado,8
+229,El horno explotó y hay humo negro,bomberos,simulado,8
+230,"Chispa en cable del poste, peligroso",bomberos,simulado,6
+231,Mi papá se cayó y no se puede levantar ayuda,ambulancia,simulado,9
+232,Hay un incendio en el edificio de al lado,bomberos,simulado,9
+233,Me están robando el celular en la calle,policia,simulado,8
+234,Chocaron dos carros en la autopista,transito,simulado,6
+235,Voy a comprar pan en la tienda,ninguno,simulado,7
+236,Una señora se desmayó en el bus,ambulancia,simulado,7
+237,Sale mucho humo de esa casa,bomberos,simulado,6
+238,Hay una pelea con cuchillos en el bar,policia,simulado,8
+239,El semáforo está intermitente y hay confusión,transito,simulado,7
+240,Mañana tengo cita con el dentista,ninguno,simulado,6
+241,Mi hermano se cortó profundo y sangra mucho,ambulancia,simulado,8
+242,Huele a gas en todo el apartamento,bomberos,simulado,7
+243,Están amenazando a mi vecino,policia,simulado,5
+244,Volcó un camión en la vía principal,transito,simulado,7
+245,Qué rico está el clima hoy,ninguno,simulado,6
+246,Bebé no respira bien y está morado,ambulancia,simulado,7
+247,Explotó algo en la cocina del restaurante,bomberos,simulado,7
+248,Hay disturbios y están rompiendo vidrios,policia,simulado,6
+249,Accidente de moto frente al colegio,transito,simulado,6
+250,Me gusta ver películas los domingos,ninguno,simulado,6
+251,Creo que mi abuelo tuvo un infarto,ambulancia,simulado,7
+252,Incendio forestal cerca de las montañas,bomberos,simulado,6
+253,Escuché disparos en la esquina,policia,simulado,5
+254,Trancón terrible en la salida sur,transito,simulado,6
+255,Voy para la universidad en bus,ninguno,simulado,6
+256,Niño atropellado necesita ambulancia urgente,ambulancia,simulado,5
+257,Se incendió un carro en el parqueadero,bomberos,simulado,7
+258,Robo a mano armada en el supermercado,policia,simulado,7
+259,Se dañó el puente y no se puede pasar,transito,simulado,9
+260,Estoy cocinando arroz con pollo,ninguno,simulado,5
+261,Alguien se ahogó en la piscina,ambulancia,simulado,6
+262,Fuego en el basurero municipal,bomberos,simulado,5
+263,Secuestraron a una persona en camioneta negra,policia,simulado,7
+264,Hueco enorme en mitad de la carretera,transito,simulado,7
+265,Qué aburrido está el trabajo hoy,ninguno,simulado,6
+266,Mujer embarazada con dolores de parto,ambulancia,simulado,6
+267,Corto circuito y hay chispas por todos lados,bomberos,simulado,8
+268,Están vandalizando el parque,policia,simulado,4
+269,Cierre total de la avenida por manifestación,transito,simulado,7
+270,Me voy a dormir temprano,ninguno,simulado,5
+271,Accidente laboral con herido grave,ambulancia,simulado,5
+272,Llamas saliendo del techo de una bodega,bomberos,simulado,7
+273,Asalto en progreso en la joyería,policia,simulado,6
+274,Derrumbe bloquea la vía,transito,simulado,4
+275,Estoy viendo un tutorial de cocina,ninguno,simulado,6
+276,Convulsiones y no para de temblar,ambulancia,simulado,6
+277,Explosión en una fábrica de químicos,bomberos,simulado,6
+278,Violencia doméstica se escuchan gritos,policia,simulado,5
+279,Árbol caído atravesado en la calle,transito,simulado,6
+280,Hace mucho calor esta tarde,ninguno,simulado,5
+281,Sobredosis necesitamos ayuda inmediata,ambulancia,simulado,4
+282,Incendio de pastizal se está expandiendo,bomberos,simulado,6
+283,Intento de secuestro de un niño,policia,simulado,6
+284,Semáforo caído en el cruce,transito,simulado,5
+285,Voy a regar las plantas,ninguno,simulado,5
+286,Paro cardíaco en el gimnasio,ambulancia,simulado,5
+287,Olor fuerte a quemado en el edificio,bomberos,simulado,7
+288,Están golpeando a alguien en el callejón,policia,simulado,7
+289,Choque múltiple con varios heridos,transito,simulado,5
+290,Me encanta este libro que estoy leyendo,ninguno,simulado,7
+291,Electrocutado trabajando en el poste,ambulancia,simulado,5
+292,Fuego en los cables de alta tensión,bomberos,simulado,7
+293,Robo de vehículo con violencia,policia,simulado,5
+294,Inundación en el túnel no se puede pasar,transito,simulado,8
+295,Qué bonita canción están poniendo,ninguno,simulado,5
+296,Fractura expuesta pierna doblada,ambulancia,simulado,4
+297,Se está quemando un lote baldío,bomberos,simulado,6
+298,Amenaza de bomba en el centro comercial,policia,simulado,7
+299,Bus varado en medio de la autopista,transito,simulado,7
+300,Estoy organizando mi cuarto,ninguno,simulado,4
+301,Hemorragia que no para de sangrar,ambulancia,simulado,6
+302,Incendio eléctrico en el transformador,bomberos,simulado,5
+303,Peleas callejeras con muchas personas,policia,simulado,5
+304,Accidente con camión cisterna volcado,transito,simulado,5
+305,Voy a ver a mis amigos,ninguno,simulado,6
+306,Quemaduras de tercer grado por aceite hirviendo,ambulancia,simulado,7
+307,Llamas en el cuarto piso del hotel,bomberos,simulado,7
+308,Están vendiendo droga en la esquina,policia,simulado,6
+309,Desvío por obras mal señalizado,transito,simulado,5
+310,Me gusta tomar café en las mañanas,ninguno,simulado,7
+311,Anciano con problemas para respirar,ambulancia,simulado,5
+312,Fuego en la cocina se salió de control,bomberos,simulado,8
+313,Asalto con arma blanca en el parque,policia,simulado,7
+314,Camión perdió la carga en la vía,transito,simulado,7
+315,Estoy planeando mis vacaciones,ninguno,simulado,4
+316,Ataque de asma severo necesito ayuda,ambulancia,simulado,6
+317,Humo negro saliendo de una ventana,bomberos,simulado,6
+318,Secuestro express reportan los vecinos,policia,simulado,5
+319,Derrame de combustible en la carretera,transito,simulado,6
+320,Qué lindo día para salir a caminar,ninguno,simulado,7
+321,Mordedura de perro sangra mucho,ambulancia,simulado,5
+322,Incendio forestal fuera de control,bomberos,simulado,5
+323,Violación están pidiendo auxilio,policia,simulado,4
+324,Colisión frontal dos vehículos destruidos,transito,simulado,5
+325,Estoy haciendo ejercicio en casa,ninguno,simulado,5
+326,Diabético inconsciente necesita insulina,ambulancia,simulado,4
+327,Explosión de cilindro de gas,bomberos,simulado,5
+328,Están disparando desde un carro,policia,simulado,5
+329,Tractomula atravesada bloquea ambos carriles,transito,simulado,5
+330,Me voy a bañar y después a dormir,ninguno,simulado,8
+331,Ahogamiento en el río auxilio,ambulancia,simulado,5
+332,Se quema un apartamento completo,bomberos,simulado,5
+333,Hurto en residencia con personas adentro,policia,simulado,6
+334,Motociclista accidentado en el suelo,transito,simulado,5
+335,Hace frío hoy mejor me abrigo,ninguno,simulado,6
+336,Desmayo por calor en la fila,ambulancia,simulado,6
+337,Corto circuito empezó un incendio pequeño,bomberos,simulado,6
+338,Intento de robo a taxi,policia,simulado,5
+339,Choque en cadena en la autopista,transito,simulado,6
+340,Qué rico almorcé hoy,ninguno,simulado,4
+341,Caída de altura trabajador de construcción,ambulancia,simulado,6
+342,Fuego se extendió a casas vecinas,bomberos,simulado,6
+343,Están rompiendo puertas para entrar a robar,policia,simulado,7
+344,Carro volcado con personas atrapadas adentro,transito,simulado,6
+345,Estoy regando las matas del jardín,ninguno,simulado,6
+346,Crisis hipertensiva dolor en el pecho,ambulancia,simulado,6
+347,Incendio en taller mecánico con llantas,bomberos,simulado,6
+348,Disturbios con piedras y palos,policia,simulado,5
+349,Poste de luz caído sobre un vehículo,transito,simulado,7
+350,Me gusta escuchar música relajante,ninguno,simulado,5
+351,Embarazada sangrando mucho dolor,ambulancia,simulado,4
+352,Fuego en depósito de madera,bomberos,simulado,5
+353,Peleas con armas cortan a la gente,policia,simulado,7
+354,Señalización borrada causa accidentes,transito,simulado,4
+355,Voy a preparar la cena,ninguno,simulado,5
+356,Herida con objeto punzante abdomen,ambulancia,simulado,5
+357,Explosión seguida de incendio intenso,bomberos,simulado,5
+358,Extorsión amenazaron a mi familia,policia,simulado,5
+359,Bus escolar chocó contra baranda,transito,simulado,5
+360,Estoy leyendo las noticias,ninguno,simulado,4
+361,Reacción alérgica se hinchó la garganta,ambulancia,simulado,6
+362,Incendio de vehículo en movimiento,bomberos,simulado,5
+363,Robo de establecimiento comercial armados,policia,simulado,5
+364,Accidente peatonal atropellado corriendo,transito,simulado,4
+365,Qué bien dormí anoche,ninguno,simulado,4
+366,Intoxicación por alimentos vomita sin parar,ambulancia,simulado,6
+367,Fuego en basurero se riega rápido,bomberos,simulado,6
+368,Asesinato acaban de disparar,policia,simulado,4
+369,Calle inundada carros varados,transito,simulado,4
+370,Me voy para donde mi mamá,ninguno,simulado,6
+371,Golpe fuerte en la cabeza inconsciente,ambulancia,simulado,6
+372,Incendio en fábrica textil mucho humo,bomberos,simulado,6
+373,Están asaltando el banco,policia,simulado,4
+374,Ciclista herido en la ciclovía,transito,simulado,5
+375,Estoy limpiando la casa,ninguno,simulado,4
+376,Hipoglucemia diabético perdió el conocimiento,ambulancia,simulado,5
+377,Llamas enormes se ve desde lejos,bomberos,simulado,6
+378,Agresión sexual en curso gritan,policia,simulado,5
+379,Paso peatonal sin señales muy peligroso,transito,simulado,6
+380,Me gusta ver videos en internet,ninguno,simulado,6
+381,Ataque epiléptico no deja de convulsionar,ambulancia,simulado,6
+382,Fuego en cultivos se propaga,bomberos,simulado,5
+383,Amenazas de muerte contra vecinos,policia,simulado,5
+384,Moto chocó de frente contra carro,transito,simulado,6
+385,Voy a sacar al perro,ninguno,simulado,5
+386,Bebé se atragantó y se puso azul,ambulancia,simulado,7
+387,Olor fuerte a gas y veo llamas,bomberos,simulado,7
+388,Secuestro exprés llevan a alguien a la fuerza,policia,simulado,8
+389,Derrumbe en la montaña tapa la carretera,transito,simulado,7
+390,Hace sol perfecto para lavar ropa,ninguno,simulado,6
+391,Fractura de cuello no muevan,ambulancia,simulado,5
+392,Explosión en planta química evacuación,bomberos,simulado,5
+393,Riña con heridos de bala,policia,simulado,5
+394,Camión se quedó sin frenos bajando,transito,simulado,6
+395,Estoy jugando con mis hijos,ninguno,simulado,5
+396,Paro respiratorio no tiene pulso,ambulancia,simulado,5
+397,Fuego se metió al bosque,bomberos,simulado,5
+398,Están forzando la puerta de mi casa,policia,simulado,7
+399,Cables caídos bloquean el paso,transito,simulado,5
+400,Me gusta desayunar huevos revueltos,ninguno,simulado,5
+401,Corte profundo con sierra eléctrica,ambulancia,simulado,5
+402,Incendio en estación de servicio gasolina,bomberos,simulado,6
+403,Tiroteo en el barrio,policia,simulado,4
+404,Puente colapsó cayeron vehículos,transito,simulado,4
+405,Qué bonito atardecer hoy,ninguno,simulado,4
+406,Amputación accidental dedo cortado,ambulancia,simulado,4
+407,Fuego subterráneo sale humo del piso,bomberos,simulado,6
+408,Pandilla atacando transeúntes,policia,simulado,3
+409,Barrera de peaje dañada autos chocando,transito,simulado,6
+410,Estoy estudiando para el examen,ninguno,simulado,5
+411,Ataque cardíaco dolor intenso pecho,ambulancia,simulado,5
+412,Se quema un depósito de papel,bomberos,simulado,6
+413,Violencia intrafamiliar golpes fuertes,policia,simulado,4
+414,Vía cerrada por accidente fatal,transito,simulado,5
+415,Me voy a encontrar con Juan,ninguno,simulado,6
+416,Envenenamiento tomó veneno para ratas,ambulancia,simulado,5
+417,Incendio en zona industrial,bomberos,simulado,4
+418,Atraco a pasajeros de buseta,policia,simulado,5
+419,Choque contra muro de contención,transito,simulado,5
+420,Voy a tender la cama,ninguno,simulado,5
+421,Crisis de pánico no puede respirar,ambulancia,simulado,6
+422,Corto en cables produce incendio,bomberos,simulado,5
+423,Asesinan a alguien cuchilladas,policia,simulado,4
+424,Tráfico no avanza hace horas,transito,simulado,5
+425,Estoy viendo la novela,ninguno,simulado,4
+426,Herido de bala en el tórax,ambulancia,simulado,6
+427,Fuego consumió toda la bodega,bomberos,simulado,5
+428,Hurto de moto frente a todos,policia,simulado,6
+429,Semáforo en rojo no funciona,transito,simulado,5
+430,Me gusta tomar sol un rato,ninguno,simulado,6
+431,Hipotermia persona congelándose,ambulancia,simulado,3
+432,Incendio vehicular túnel lleno de humo,bomberos,simulado,6
+433,Están golpeando a una mujer brutalmente,policia,simulado,6
+434,Retención masiva de vehículos por protesta,transito,simulado,6
+435,Hoy es un día normal,ninguno,simulado,5
+436,Shock anafiláctico alergia grave,ambulancia,simulado,4
+437,Fuego en carro de bomberos increíblemente,bomberos,simulado,6
+438,Roban con pistola en la tienda,policia,simulado,6
+439,Tracto camión sin luces chocó,transito,simulado,5
+440,Voy a ver televisión,ninguno,simulado,4
+441,Politraumatismo accidente terrible múltiples lesiones,ambulancia,simulado,5
+442,Explosión de transformador inicia fuego,bomberos,simulado,5
+443,Riña masiva muchos lastimados,policia,simulado,4
+444,Carro en llamas en medio del tráfico,transito,simulado,7
+445,Me gusta el helado de vainilla,ninguno,simulado,6
+446,Hemorragia interna golpe en abdomen,ambulancia,simulado,5
+447,Se quema el mercado central rápido,bomberos,simulado,6
+448,Están robando cables de luz,policia,simulado,5
+449,Desbarrancamiento de bus con pasajeros,transito,simulado,5
+450,Qué buena estuvo la comida,ninguno,simulado,5
+451,Parto inminente en la calle,ambulancia,simulado,5
+452,Cortocircuito generó incendio eléctrico masivo,bomberos,simulado,5
+453,Sicariato motociclistas disparando,policia,simulado,3
+454,Hundimiento de vía cayó un carro,transito,simulado,6
+455,Estoy charlando con mi hermana,ninguno,simulado,5
+456,Traumatismo craneoencefálico grave,ambulancia,simulado,3
+457,Fuego arrasa con viviendas,bomberos,simulado,4
+458,Secuestro de menor de edad,policia,simulado,5
+459,Accidente con fuga del responsable,transito,simulado,5
+460,Me voy a cortar el pelo,ninguno,simulado,6
+461,Shock hipovolémico perdió mucha sangre,ambulancia,simulado,5
+462,Incendio forestal amenaza casas,bomberos,simulado,4
+463,Retén ilegal armados,policia,simulado,3
+464,Volcamiento de buseta escolar,transito,simulado,4
+465,Qué sueño tengo hoy,ninguno,simulado,4
+466,Esguince de tobillo con inflamación,ambulancia,simulado,5
+467,Fuego en torre eléctrica,bomberos,simulado,4
+468,Abuso infantil llanto desesperado,policia,simulado,4
+469,Caravana bloqueada por derrumbe,transito,simulado,4
+470,Estoy arreglando el jardín,ninguno,simulado,4
+471,Crisis asmática no entra aire,ambulancia,simulado,5
+472,Explosión en refinería enorme incendio,bomberos,simulado,5
+473,Linchamiento en plena calle,policia,simulado,4
+474,Peatón atropellado por bus,transito,simulado,4
+475,Me encanta el fútbol,ninguno,simulado,4
+476,Herida por arma de fuego múltiple,ambulancia,simulado,6
+477,Llamas consumieron el techo completo,bomberos,simulado,5
+478,Asaltan a repartidor lo golpean,policia,simulado,5
+479,Cruce sin pare causa choques,transito,simulado,5
+480,Voy a comprar frutas,ninguno,simulado,4
+481,Intoxicación por monóxido de carbono,ambulancia,simulado,5
+482,Incendio provocado con gasolina,bomberos,simulado,4
+483,Están quebrando ventanas de carros,policia,simulado,5
+484,Bus chocó baranda puente peligro,transito,simulado,5
+485,Estoy feliz hoy,ninguno,simulado,3
+486,Ahogamiento por inmersión rescaten,ambulancia,simulado,4
+487,Fuego eléctrico en subestación,bomberos,simulado,4
+488,Balacera entre bandas,policia,simulado,3
+489,Semáforo dañado cruce caótico,transito,simulado,4
+490,Me voy a acostar,ninguno,simulado,4
+491,Mordedura de serpiente venenosa,ambulancia,simulado,4
+492,Incendio en planta de reciclaje,bomberos,simulado,5
+493,Vandalismo destrozan paradero,policia,simulado,3
+494,Accidente de tráiler con químicos,transito,simulado,5
+495,Qué día tan largo,ninguno,simulado,4
+496,Herido por explosión metralla,ambulancia,simulado,4
+497,Fuego en depósito de llantas,bomberos,simulado,5
+498,Atraco a banco en curso,policia,simulado,5
+499,Congestión vehicular total colapso,transito,simulado,4
+500,Estoy aprendiendo a cocinar,ninguno,simulado,4
+501,Luxación de hombro brazo colgando,ambulancia,simulado,5
+502,Explosión seguida llamas altísimas,bomberos,simulado,4
+503,Disturbios queman llantas,policia,simulado,3
+504,Vía pavimento hundido peligro,transito,simulado,4
+505,Me gusta pasear en bici,ninguno,simulado,5
+506,Hemorragia nasal no para,ambulancia,simulado,4
+507,Incendio consume nave industrial,bomberos,simulado,4
+508,Extorsión amenazan con secuestro,policia,simulado,4
+509,Tractomula volcada con carga suelta,transito,simulado,5
+510,Voy al supermercado,ninguno,simulado,3
+511,Golpe de calor deshidratación severa,ambulancia,simulado,5
+512,Corto eléctrico múltiples focos incendio,bomberos,simulado,5
+513,Disparos cerca del colegio,policia,simulado,4
+514,Choque en cadena niebla espesa,transito,simulado,5
+515,Estoy descansando un rato,ninguno,simulado,4
+516,Quemadura química ácido derramado,ambulancia,simulado,4
+517,Fuego se propaga velozmente,bomberos,simulado,4
+518,Fleteo roban camiones,policia,simulado,3
+519,Moto derrapó curva peligrosa,transito,simulado,4
+520,Me voy a lavar los dientes,ninguno,simulado,6
+521,Presión arterial altísima urgente,ambulancia,simulado,4
+522,Incendio estructural edificio antiguo,bomberos,simulado,4
+523,Crimen organizado balacera,policia,simulado,3
+524,Vía sin iluminación oscuro peligroso,transito,simulado,5
+525,Qué cansado estoy,ninguno,simulado,3
+526,Contusión cerebral inconsciente,ambulancia,simulado,3
+527,Fuego alcanzó bombonas gas peligro,bomberos,simulado,5
+528,Roban con intimidación,policia,simulado,3
+529,Neblina densa visibilidad cero,transito,simulado,4
+530,Estoy muy contento,ninguno,simulado,3
+531,Arritmia cardíaca palpitaciones fuertes,ambulancia,simulado,4
+532,Explosión gasolinera llamas enormes,bomberos,simulado,4
+533,Están golpeando a policías,policia,simulado,4
+534,Conductor ebrio zigzagueando,transito,simulado,3
+535,Me gusta bailar salsa,ninguno,simulado,4
+536,Esguince cervical por choque,ambulancia,simulado,4
+537,Incendio descontrolado avanza,bomberos,simulado,3
+538,Asesinan con machete,policia,simulado,3
+539,Carro sin frenos cuesta abajo,transito,simulado,5
+540,Voy a estudiar inglés,ninguno,simulado,4
+541,Crisis nerviosa temblores intensos,ambulancia,simulado,4
+542,Fuego en taller de soldadura,bomberos,simulado,5
+543,Roban a mano armada taxista,policia,simulado,5
+544,Pinchazo masivo clavos regados,transito,simulado,4
+545,Estoy cocinando pasta,ninguno,simulado,3
+546,Neumotórax dificultad para respirar,ambulancia,simulado,4
+547,Incendio en almacén de combustibles,bomberos,simulado,5
+548,Secuestran empresario camioneta,policia,simulado,3
+549,Carretera resbaladiza lluvia,transito,simulado,3
+550,Me encanta el café,ninguno,simulado,4
+551,Shock séptico infección generalizada,ambulancia,simulado,4
+552,Llamas alcanzan cables alta tensión,bomberos,simulado,5
+553,Amenaza bomba centro ciudad,policia,simulado,4
+554,Accidente avión pequeño carretera,transito,simulado,4
+555,Qué bonito el paisaje,ninguno,simulado,4
+556,Laceración profunda muslo sangrado,ambulancia,simulado,4
+557,Fuego en vivienda ancianos atrapados,bomberos,simulado,5
+558,Robo colectivo asaltan bus,policia,simulado,4
+559,Señal de tránsito caída confusión,transito,simulado,5
+560,Estoy muy relajado,ninguno,simulado,3
+561,Deshidratación severa insolación,ambulancia,simulado,3
+562,Cortocircuito generó llamarada,bomberos,simulado,3
+563,Violencia física calle,policia,simulado,3
+564,Vehículo contravía peligro inminente,transito,simulado,4
+565,Me gusta el chocolate,ninguno,simulado,4
+566,Picadura insecto reacción grave,ambulancia,simulado,4
+567,Explosión cilindro incendio rápido,bomberos,simulado,4
+568,Atracan con navaja,policia,simulado,3
+569,Barrera dañada riesgo caída,transito,simulado,4
+570,Voy a pasear un rato,ninguno,simulado,5
+571,Trombosis síntomas de ACV,ambulancia,simulado,4
+572,Fuego consume mercancía bodega,bomberos,simulado,4
+573,Asaltan a punta de pistola,policia,simulado,5
+574,Poste inclinado puede caer,transito,simulado,4
+575,Estoy lavando los platos,ninguno,simulado,4
+576,Fractura costillas dificultad respirar,ambulancia,simulado,4
+577,Incendio en pastizal seco,bomberos,simulado,4
+578,Pandillas se enfrentan armadas,policia,simulado,4
+579,Desvío improvisado sin señales,transito,simulado,4
+580,Me gusta leer novelas,ninguno,simulado,4
+581,Herida penetrante tórax neumotórax,ambulancia,simulado,4
+582,Explosión taller pirotecnia,bomberos,simulado,3
+583,Roban bicicletas amenazando,policia,simulado,3
+584,Camión pierde frenos túnel,transito,simulado,4
+585,Qué linda la luna,ninguno,simulado,4
+586,Pérdida conocimiento súbita golpe,ambulancia,simulado,4
+587,Fuego en zona residencial evacuación,bomberos,simulado,5
+588,Hurtan celulares intimidando,policia,simulado,3
+589,Autopista bloqueada por marcha,transito,simulado,4
+590,Estoy muy tranquilo,ninguno,simulado,3
+591,Hay fuego saliendo del techo de una casa,bomberos,simulado,9
+592,Una chispa en el transformador explotó,bomberos,simulado,7
+593,Parece que se incendió el carro de un señor,bomberos,simulado,9
+594,Se quema un colchón en el callejón,bomberos,simulado,7
+595,Mucho humo en la esquina del taller,bomberos,simulado,7
+596,"El basurero arde, huele horrible",bomberos,simulado,6
+597,Vidrio roto y humo en la tienda de ropa,bomberos,simulado,8
+598,Escucho una explosión detrás del edificio,bomberos,simulado,8
+599,Vecina dice que huele a gas en su cocina,bomberos,simulado,9
+600,Hay fuego en el árbol frente a mi casa,bomberos,simulado,8
+601,"Luces raras en los cables, parecen chispas",bomberos,simulado,8
+602,"El tanque de gas hace ruido, peligroso",bomberos,simulado,7
+603,Se escucha una explosión pequeña en el sótano,bomberos,simulado,8
+604,Se quema el pasto del parque,bomberos,simulado,6
+605,Una moto se prendió fuego después del choque,bomberos,simulado,9
+606,Se está llenando de humo el apartamento,bomberos,simulado,7
+607,Un señor prende basura y se descontroló,bomberos,simulado,8
+608,Chispeando el cable de luz en la calle,bomberos,simulado,7
+609,Algo explotó en el restaurante del centro,bomberos,simulado,8
+610,Huele a quemado en todo el edificio,bomberos,simulado,7
+611,Sale humo del motor del bus,bomberos,simulado,6
+612,Hay un incendio en el depósito,bomberos,simulado,6
+613,El microondas explotó y hay fuego,bomberos,simulado,7
+614,Llamas saliendo del balcón de arriba,bomberos,simulado,7
+615,Humo denso saliendo del garaje,bomberos,simulado,6
+616,Se quema una fábrica cerca del río,bomberos,simulado,7
+617,Cables quemados en el poste principal,bomberos,simulado,6
+618,Fuego dentro del bus estacionado,bomberos,simulado,6
+619,Vecinos gritan por incendio en la cuadra,bomberos,simulado,8
+620,"Olor raro, parece gas en la cocina",bomberos,simulado,8
+621,El horno se prendió y no se apaga,bomberos,simulado,8
+622,Fuego cerca del transformador eléctrico,bomberos,simulado,6
+623,Explosión fuerte en local de pinturas,bomberos,simulado,7
+624,Sale humo negro del taller de autos,bomberos,simulado,7
+625,Una chispa prendió el pasto seco,bomberos,simulado,7
+626,Casa vieja se incendió de repente,bomberos,simulado,6
+627,Se quema un camión cargado de cajas,bomberos,simulado,8
+628,Llamas visibles desde el parque,bomberos,simulado,6
+629,Gas filtrado en la panadería,bomberos,simulado,5
+630,Humo espeso cubre la avenida,bomberos,simulado,5
+631,Robaron una moto frente al colegio,policia,simulado,7
+632,Dos tipos peleando en la esquina del bar,policia,simulado,8
+633,Se escuchan gritos y vidrios rotos,policia,simulado,6
+634,Le quitaron el bolso a una señora,policia,simulado,7
+635,Hay un hombre con cuchillo amenazando gente,policia,simulado,9
+636,Intentaron entrar a la casa del vecino,policia,simulado,7
+637,Pelea grande afuera del supermercado,policia,simulado,6
+638,Se escucha una discusión fuerte en el parque,policia,simulado,8
+639,Varios tipos rompiendo vidrios del carro,policia,simulado,8
+640,Se robaron una bici del estacionamiento,policia,simulado,7
+641,Hombre sospechoso merodeando por la cuadra,policia,simulado,7
+642,Un grupo empuja a la gente en el bus,policia,simulado,9
+643,"Gritos de ayuda en la calle, parece robo",policia,simulado,9
+644,Están peleando con botellas afuera del bar,policia,simulado,8
+645,Se metieron a la tienda por la ventana,policia,simulado,8
+646,Un ladrón corrió hacia el parque,policia,simulado,6
+647,Pelea de dos tipos en el andén,policia,simulado,6
+648,Se escuchan disparos en la esquina,policia,simulado,6
+649,Robo en la panadería del barrio,policia,simulado,6
+650,Le arrebataron el celular a un chico,policia,simulado,7
+651,Una señora grita que la están siguiendo,policia,simulado,8
+652,Dos carros se cierran y se bajan a pelear,policia,simulado,9
+653,Sujeto con actitud rara en la parada del bus,policia,simulado,9
+654,Un tipo golpeó a otro en plena calle,policia,simulado,8
+655,Mucho ruido y gritos en la casa vecina,policia,simulado,8
+656,Hombre tirando piedras a los carros,policia,simulado,7
+657,Pelea fuerte en la cancha del barrio,policia,simulado,7
+658,Se metieron por la ventana del segundo piso,policia,simulado,8
+659,Intento de robo en el cajero,policia,simulado,5
+660,"Hay disturbios en la plaza, mucha gente",policia,simulado,8
+661,Discutiendo fuerte dos hombres en el mercado,policia,simulado,8
+662,Le rompieron el vidrio al carro de mi vecino,policia,simulado,9
+663,Un tipo grita amenazas al otro,policia,simulado,6
+664,Se pelean por una moto en la esquina,policia,simulado,7
+665,"Muchos jóvenes corriendo con mochilas, raro",policia,simulado,8
+666,Gritos de pelea dentro del local,policia,simulado,6
+667,"Rompen vidrios del kiosko, peligroso",policia,simulado,6
+668,Un tipo empuja gente en la fila,policia,simulado,6
+669,Golpes y gritos fuertes en la calle,policia,simulado,6
+670,Una persona corre con bolso ajeno,policia,simulado,6
+671,Trancón enorme por choque de tres carros,transito,simulado,8
+672,Semáforo dañado en la avenida principal,transito,simulado,6
+673,Accidente entre bus y taxi en el puente,transito,simulado,8
+674,"Moto tirada en el suelo, tráfico detenido",transito,simulado,8
+675,Carro varado bloqueando la vía,transito,simulado,6
+676,Demasiado trancón en la autopista norte,transito,simulado,7
+677,Choque leve pero nadie se mueve,transito,simulado,7
+678,Camión cruzado en la rotonda,transito,simulado,5
+679,Moto chocó con bici en la esquina,transito,simulado,7
+680,No funciona el semáforo del centro,transito,simulado,6
+681,Buses parados bloqueando toda la calle,transito,simulado,7
+682,Hay un hueco grande que causa trancones,transito,simulado,8
+683,Accidente con herido en la autopista,transito,simulado,7
+684,"Tráfico pesado, no se mueve nada",transito,simulado,6
+685,"Camión derramó aceite, peligra el paso",transito,simulado,8
+686,Dos carros chocaron de frente,transito,simulado,5
+687,Moto se cayó por hueco en la vía,transito,simulado,7
+688,Se dañó el semáforo de la esquina,transito,simulado,6
+689,Carro parqueado en plena curva,transito,simulado,6
+690,Choque triple cerca del peaje,transito,simulado,5
+691,Trancón por accidente en el puente,transito,simulado,6
+692,Moto sin luces casi se estrella,transito,simulado,6
+693,Una volqueta bloquea toda la vía,transito,simulado,7
+694,Bus atravesado en la avenida,transito,simulado,5
+695,Mucho tráfico por cierre de vía,transito,simulado,6
+696,Vehículo dañado causando congestión,transito,simulado,5
+697,Choque múltiple en la glorieta,transito,simulado,5
+698,Calle cerrada por derrame de gasolina,transito,simulado,7
+699,Semáforo sin funcionar todo el día,transito,simulado,6
+700,Moto accidentada en plena autopista,transito,simulado,6
+701,Carro se volcó saliendo del túnel,transito,simulado,6
+702,Trancón gigante desde la universidad,transito,simulado,6
+703,Accidente leve pero genera trancón,transito,simulado,6
+704,Se rompió la tapa del alcantarillado,transito,simulado,6
+705,Muchos carros pitando sin avanzar,transito,simulado,6
+706,Tráfico detenido por choque de moto,transito,simulado,6
+707,Camión dañado en la mitad del puente,transito,simulado,7
+708,Bus con llanta pinchada bloquea carril,transito,simulado,7
+709,"Semáforo parpadea, genera caos",transito,simulado,5
+710,Vehículo en contravía en la autopista,transito,simulado,6
+711,"Voy por pan, regreso en cinco",ninguno,simulado,6
+712,Ayer vi una peli buenísima,ninguno,simulado,5
+713,"Hace calor, quiero una soda fría",ninguno,simulado,6
+714,El perro del vecino ladra mucho,ninguno,simulado,6
+715,Voy tarde pa’l trabajo otra vez,ninguno,simulado,6
+716,"Se dañó mi celular, no prende",ninguno,simulado,6
+717,Mañana hay partido en la cancha,ninguno,simulado,6
+718,Estoy cocinando arroz con pollo,ninguno,simulado,5
+719,Quedamos pa’ tomar café en la tarde,ninguno,simulado,7
+720,Hoy toca limpiar toda la casa,ninguno,simulado,6
+721,El bus se demoró un montón,ninguno,simulado,6
+722,Compré pan y leche en la tienda,ninguno,simulado,6
+723,"Qué sueño tengo, no dormí nada",ninguno,simulado,7
+724,"Me corté el pelo hoy, quedó raro",ninguno,simulado,7
+725,Voy al gym en un rato,ninguno,simulado,5
+726,Tocó lavar ropa todo el día,ninguno,simulado,6
+727,Se me acabó el café otra vez,ninguno,simulado,6
+728,Mi gato tumbó una planta,ninguno,simulado,5
+729,Estuvo buena la comida de hoy,ninguno,simulado,6
+730,"Mucha lluvia, mejor no salgo",ninguno,simulado,5
+731,No hay señal de wifi,ninguno,simulado,4
+732,Tengo clase temprano mañana,ninguno,simulado,5
+733,Voy a visitar a mi abuela,ninguno,simulado,5
+734,No encuentro las llaves del carro,ninguno,simulado,6
+735,"Me duele la cabeza, será el clima",ninguno,simulado,7
+736,"Tarde otra vez, el bus no pasa",ninguno,simulado,6
+737,Hoy me tocó cocinar,ninguno,simulado,4
+738,Mi compa llegó con pizza,ninguno,simulado,5
+739,Se me olvidó comprar azúcar,ninguno,simulado,5
+740,Puse música pa’ limpiar,ninguno,simulado,4
+741,Ayer vi una serie buenísima,ninguno,simulado,5
+742,Voy al súper más tarde,ninguno,simulado,4
+743,"Mucho calor hoy, no aguanto",ninguno,simulado,5
+744,Salí a caminar un rato,ninguno,simulado,5
+745,Estoy aburrido en la casa,ninguno,simulado,5
+746,Compré fruta en la plaza,ninguno,simulado,5
+747,Quedamos pa’ ver el partido,ninguno,simulado,5
+748,Mucha gente en el centro,ninguno,simulado,5
+749,No hay agua desde la mañana,ninguno,simulado,5
+750,Voy a dormir una siesta,ninguno,simulado,5
+751,Un hombre se desplomó en la parada del bus,ambulancia,simulado,9
+752,Niña con fiebre alta y mareo en la escuela,ambulancia,simulado,9
+753,Persona sin conocimiento dentro del carro,ambulancia,simulado,7
+754,Anciano cayó y sangra por la cabeza,ambulancia,simulado,8
+755,Se escucha que piden una ambulancia urgente,ambulancia,simulado,8
+756,Tipo con dolor en el pecho y sudando,ambulancia,simulado,8
+757,Mujer embarazada se desmayó en el mercado,ambulancia,simulado,8
+758,Se cayó un ciclista y no se levanta,ambulancia,simulado,7
+759,Un niño se golpeó la boca con el suelo,ambulancia,simulado,8
+760,Se descompuso alguien en el bus,ambulancia,simulado,6
+761,Persona con ataque epiléptico en la plaza,ambulancia,simulado,8
+762,Gritan que un señor no respira bien,ambulancia,simulado,7
+763,Una señora con la pierna fracturada,ambulancia,simulado,6
+764,Un hombre sangra mucho del brazo,ambulancia,simulado,7
+765,Persona tirada frente al restaurante,ambulancia,simulado,6
+766,Se cayó del techo arreglando algo,ambulancia,simulado,6
+767,Chocó una moto y el conductor no se mueve,ambulancia,simulado,9
+768,"Niño llorando, dice que le duele el pecho",ambulancia,simulado,9
+769,Una señora se desmayó en el banco,ambulancia,simulado,7
+770,"Joven con herida en la pierna, mucha sangre",ambulancia,simulado,9
+771,Un muchacho está vomitando y se marea,ambulancia,simulado,8
+772,Persona con golpe fuerte en la cabeza,ambulancia,simulado,7
+773,Anciano sin pulso en el parque,ambulancia,simulado,6
+774,Mujer descompuesta en la fila del cajero,ambulancia,simulado,8
+775,Se cayó por las escaleras y no se mueve,ambulancia,simulado,8
+776,Niño con ataque de tos muy fuerte,ambulancia,simulado,7
+777,Hombre herido pide ayuda frente al bus,ambulancia,simulado,8
+778,Mujer mareada pide que llamen médicos,ambulancia,simulado,7
+779,Un señor se cortó con una botella,ambulancia,simulado,7
+780,Parece que se fracturó la pierna,ambulancia,simulado,6
+781,Sale humo de la cocina del restaurante,bomberos,simulado,7
+782,Un transformador explotó y hay fuego,bomberos,simulado,7
+783,Incendio pequeño en el techo del colegio,bomberos,simulado,8
+784,Se quema un basurero en la esquina,bomberos,simulado,7
+785,Explosión de gas en el edificio viejo,bomberos,simulado,7
+786,Salen chispas del medidor de luz,bomberos,simulado,6
+787,Fuego cerca de la subestación eléctrica,bomberos,simulado,7
+788,Olor a quemado en todo el conjunto,bomberos,simulado,7
+789,Casa vieja con fuego en el tejado,bomberos,simulado,7
+790,Se incendia la moto en plena vía,bomberos,simulado,6
+791,Mucho humo detrás del supermercado,bomberos,simulado,6
+792,Un cilindro de gas bota humo,bomberos,simulado,6
+793,Llamas en el árbol junto al parque,bomberos,simulado,6
+794,Explosión leve en la cafetería,bomberos,simulado,5
+795,Fuego dentro del contenedor de basura,bomberos,simulado,7
+796,Vecinos apagan fuego con baldes,bomberos,simulado,6
+797,Tanque de gas hace ruido raro,bomberos,simulado,6
+798,Se incendió un carro estacionado,bomberos,simulado,6
+799,Chispa en el cableado de la esquina,bomberos,simulado,6
+800,Humo negro en el piso tres del edificio,bomberos,simulado,8
+801,Fuego en lote baldío detrás de las casas,bomberos,simulado,8
+802,Pequeño incendio en la cocina del bar,bomberos,simulado,8
+803,Explosión de corto circuito en poste,bomberos,simulado,6
+804,Olor a gas dentro del local,bomberos,simulado,5
+805,El horno eléctrico sacó chispas,bomberos,simulado,6
+806,Fuego saliendo de un carro accidentado,bomberos,simulado,7
+807,Incendio cerca de la bodega de cartón,bomberos,simulado,8
+808,Se quema un sofá en el balcón,bomberos,simulado,6
+809,Fuego visible desde la avenida principal,bomberos,simulado,7
+810,Luces raras y humo saliendo del cableado,bomberos,simulado,8
+811,Le quitaron la cartera a una señora,policia,simulado,7
+812,Robaron una moto hace unos minutos,policia,simulado,6
+813,Dos tipos se están peleando a golpes,policia,simulado,8
+814,Se escuchan disparos en la cuadra,policia,simulado,6
+815,Intentaron abrir un carro con ganzúa,policia,simulado,7
+816,Hombre borracho gritando en la calle,policia,simulado,7
+817,Discusión fuerte frente al supermercado,policia,simulado,6
+818,Grupo de jóvenes peleando en la esquina,policia,simulado,7
+819,Se están robando un cable del poste,policia,simulado,7
+820,Mucho escándalo en la casa de al lado,policia,simulado,7
+821,Un tipo con machete amenaza gente,policia,simulado,6
+822,Dos señores forcejeando dentro del bar,policia,simulado,7
+823,Gritos de ayuda en el parque central,policia,simulado,7
+824,Se llevan una bici ajena corriendo,policia,simulado,6
+825,Están rompiendo vidrios del local,policia,simulado,6
+826,Amenaza con arma en la esquina,policia,simulado,6
+827,Una señora dice que la están siguiendo,policia,simulado,7
+828,Hay una riña cerca del colegio,policia,simulado,6
+829,Hombre sospechoso revisando carros,policia,simulado,6
+830,Varios corriendo después de un ruido fuerte,policia,simulado,7
+831,Intento de robo en la panadería,policia,simulado,5
+832,Un sujeto forcejea con otro en la vía,policia,simulado,7
+833,Gritos de pelea en el conjunto,policia,simulado,5
+834,Dos tipos se empujan en la fila,policia,simulado,6
+835,Pelea entre taxista y moto,policia,simulado,5
+836,Se metieron a robar en el local,policia,simulado,6
+837,"Una señora llora, le robaron el bolso",policia,simulado,8
+838,Personas corriendo tras un ladrón,policia,simulado,6
+839,Mucho escándalo por pelea de pareja,policia,simulado,7
+840,Un tipo grita amenazas con botella,policia,simulado,7
+841,Trancón por accidente de bus y carro,transito,simulado,7
+842,Camión detenido bloqueando dos carriles,transito,simulado,7
+843,Moto caída frente al semáforo,transito,simulado,5
+844,Se dañó un carro en plena rotonda,transito,simulado,7
+845,Tráfico lento por choque leve,transito,simulado,5
+846,"Semáforo apagado, caos total",transito,simulado,5
+847,Dos buses varados en la autopista,transito,simulado,6
+848,"Muchos carros pitando, nadie avanza",transito,simulado,6
+849,Choque triple en la avenida sur,transito,simulado,6
+850,Trancón gigante por cierre de vía,transito,simulado,6
+851,Bus dañado bloqueando carril rápido,transito,simulado,6
+852,Moto derrapó por aceite en la vía,transito,simulado,7
+853,Semáforo intermitente causa accidentes,transito,simulado,6
+854,Carro parqueado en curva peligrosa,transito,simulado,6
+855,Auto varado en puente peatonal,transito,simulado,6
+856,Choque entre taxi y particular,transito,simulado,5
+857,Demora por obras en la vía,transito,simulado,5
+858,Accidente en la entrada del túnel,transito,simulado,6
+859,Volqueta dañada genera trancón,transito,simulado,5
+860,Carro se pasó el rojo del semáforo,transito,simulado,7
+861,Cola de carros por choque leve,transito,simulado,6
+862,Moto con llanta pinchada bloquea paso,transito,simulado,7
+863,Semáforo del norte sin funcionar,transito,simulado,6
+864,Bache enorme daña los carros,transito,simulado,5
+865,Camión derramó carga en la vía,transito,simulado,6
+866,"Accidente leve, tráfico detenido",transito,simulado,5
+867,Moto cayó por aceite en la curva,transito,simulado,7
+868,Se dañó el semáforo de la autopista,transito,simulado,6
+869,Vehículo detenido en mitad del túnel,transito,simulado,6
+870,Congestión por evento en el estadio,transito,simulado,6
+871,Fui al cine con mi pareja,ninguno,simulado,5
+872,Hice arroz y se me quemó,ninguno,simulado,5
+873,Voy saliendo al trabajo ahora,ninguno,simulado,5
+874,El gato rompió una cortina,ninguno,simulado,5
+875,Tengo que pagar el recibo hoy,ninguno,simulado,6
+876,Vi un video buenísimo en redes,ninguno,simulado,6
+877,No encuentro mi billetera,ninguno,simulado,4
+878,Huele rico el café recién hecho,ninguno,simulado,6
+879,Voy a ver una peli luego,ninguno,simulado,5
+880,El bus pasó lleno otra vez,ninguno,simulado,5
+881,"Tarde lluviosa, perfecto pa’ dormir",ninguno,simulado,5
+882,Fui a caminar un rato al parque,ninguno,simulado,6
+883,Se me mojó la ropa tendida,ninguno,simulado,5
+884,Compré pan caliente recién salido,ninguno,simulado,6
+885,Mi compa trajo empanadas,ninguno,simulado,4
+886,"Hace frío, quiero chocolate",ninguno,simulado,4
+887,Estoy viendo fútbol en casa,ninguno,simulado,5
+888,No tengo batería en el cel,ninguno,simulado,5
+889,Ayer dormí muy poco,ninguno,simulado,4
+890,Voy a bañarme ya,ninguno,simulado,4
+891,Lavo los platos y me acuesto,ninguno,simulado,5
+892,Perdí un calcetín otra vez,ninguno,simulado,5
+893,Mi perro se durmió en el sofá,ninguno,simulado,6
+894,Se fue la luz por un rato,ninguno,simulado,6
+895,Estoy esperando el bus,ninguno,simulado,4
+896,No tengo hambre hoy,ninguno,simulado,4
+897,Llovió toda la tarde,ninguno,simulado,4
+898,Mañana madrugo al trabajo,ninguno,simulado,4
+899,Voy a visitar a mi primo,ninguno,simulado,5
+900,Compré frutas frescas,ninguno,simulado,3
+901,Hace rato no veo series,ninguno,simulado,5
+902,Me da pereza salir,ninguno,simulado,4
+903,Cocinando pasta con salsa,ninguno,simulado,4
+904,El clima está raro hoy,ninguno,simulado,5
+905,Estoy cansado del tráfico,ninguno,simulado,4
+906,Me quedé sin papel higiénico,ninguno,simulado,5
+907,Se me cayó el café,ninguno,simulado,4
+908,Escuchando música tranqui,ninguno,simulado,4
+909,Voy por una pizza,ninguno,simulado,4
+910,No tengo sueño todavía,ninguno,simulado,4
+911,Un señor cayó de la escalera y sangra,ambulancia,simulado,8
+912,"Persona con dolor en el pecho, pide ayuda",ambulancia,simulado,8
+913,"Niña se desmayó en el colegio, no reacciona",ambulancia,simulado,8
+914,Hombre con golpe fuerte en la cabeza,ambulancia,simulado,7
+915,Una mujer grita de dolor en la pierna,ambulancia,simulado,8
+916,Anciano no se mueve desde hace rato,ambulancia,simulado,7
+917,Persona inconsciente dentro de la tienda,ambulancia,simulado,6
+918,Un tipo cayó de la bici y no habla,ambulancia,simulado,8
+919,"Mujer embarazada con sangrado, urgente",ambulancia,simulado,7
+920,Persona con mareo y sudor frío,ambulancia,simulado,6
+921,Hombre tirado al lado del bus,ambulancia,simulado,6
+922,Se escuchan gritos de dolor en el parque,ambulancia,simulado,8
+923,Un niño se golpeó y sangra mucho,ambulancia,simulado,7
+924,Persona convulsionando en la acera,ambulancia,simulado,5
+925,Una señora se desmayó en el metro,ambulancia,simulado,7
+926,Chocaron dos motos y hay heridos,ambulancia,simulado,7
+927,Piden ambulancia por altavoz en el estadio,ambulancia,simulado,8
+928,Hombre herido en accidente de bici,ambulancia,simulado,6
+929,"Tipo con brazo roto, se queja mucho",ambulancia,simulado,7
+930,Una mujer no respira bien en el bus,ambulancia,simulado,8
+931,"Explosión en local, fuego saliendo por la ventana",bomberos,simulado,9
+932,Fuego dentro del edificio de oficinas,bomberos,simulado,6
+933,Sale humo del motor de un bus,bomberos,simulado,6
+934,Se incendió un carro frente al estadio,bomberos,simulado,8
+935,Olor fuerte a gas en el apartamento,bomberos,simulado,6
+936,Chispas en los cables del poste principal,bomberos,simulado,7
+937,Humo en el piso dos del conjunto,bomberos,simulado,6
+938,Fuego pequeño en la cocina de mi casa,bomberos,simulado,8
+939,Se quema el pasto cerca del río,bomberos,simulado,6
+940,Humo negro detrás del edificio del banco,bomberos,simulado,8
+941,Algo explotó en el taller mecánico,bomberos,simulado,7
+942,Vecinos gritan fuego en la esquina,bomberos,simulado,6
+943,Cables echando chispas cerca del semáforo,bomberos,simulado,7
+944,"Tanque de gas con fuga, olor fuerte",bomberos,simulado,7
+945,Fuego en la basura del callejón,bomberos,simulado,6
+946,Llamas saliendo del techo de la bodega,bomberos,simulado,8
+947,Incendio forestal pequeño en el cerro,bomberos,simulado,7
+948,Explosión de horno en panadería,bomberos,simulado,6
+949,Se quemó una moto estacionada,bomberos,simulado,6
+950,Olor raro en la tubería del gas,bomberos,simulado,6
+951,Pelea con cuchillos frente al parque,policia,simulado,6
+952,"Robo a un local, rompieron la vitrina",policia,simulado,7
+953,Un tipo corre con bolso robado,policia,simulado,6
+954,Se escuchan golpes y gritos fuertes,policia,simulado,6
+955,Intento de robo dentro del bus,policia,simulado,6
+956,Pelea de pareja en plena calle,policia,simulado,6
+957,Amenaza con arma blanca a un señor,policia,simulado,7
+958,Un grupo empujando gente en el bar,policia,simulado,8
+959,Robo de celular en la parada del bus,policia,simulado,7
+960,Se pelean dos hombres en el mercado,policia,simulado,7
+961,Jóvenes lanzando piedras a los carros,policia,simulado,7
+962,Discutiendo a gritos frente a una tienda,policia,simulado,7
+963,Le rompieron el vidrio al carro,policia,simulado,6
+964,Sujeto sospechoso mirando casas,policia,simulado,6
+965,Mucho alboroto por pelea en la esquina,policia,simulado,7
+966,Un hombre con machete amenazando gente,policia,simulado,7
+967,Se escuchan disparos cerca del parque,policia,simulado,6
+968,Pelea con botellas en la calle,policia,simulado,6
+969,Se meten a robar en la tienda,policia,simulado,6
+970,Mujer gritando que le quitaron el bolso,policia,simulado,8
+971,Trancón gigante por accidente múltiple,transito,simulado,6
+972,Moto varada bloqueando el carril derecho,transito,simulado,7
+973,Semáforo sin funcionar en la rotonda,transito,simulado,6
+974,Choque de dos taxis en el centro,transito,simulado,6
+975,Bus dañado causa congestión total,transito,simulado,6
+976,Moto derrapó por aceite en el pavimento,transito,simulado,7
+977,Tráfico detenido por obras en la vía,transito,simulado,6
+978,Carro se estrelló contra un poste,transito,simulado,6
+979,Volqueta bloqueando todo el paso,transito,simulado,5
+980,Auto varado al lado del puente,transito,simulado,6
+981,Choque leve pero nadie avanza,transito,simulado,6
+982,Semáforo parpadeando genera caos,transito,simulado,5
+983,Trancón pesado desde la universidad,transito,simulado,6
+984,Vehículo giró en contravía en avenida,transito,simulado,7
+985,Camión sin frenos chocó con valla,transito,simulado,7
+986,Moto caída bloqueando carril,transito,simulado,5
+987,Tráfico detenido en el puente grande,transito,simulado,6
+988,Choque de tres carros en la glorieta,transito,simulado,7
+989,Vehículo abandonado ocupa la vía,transito,simulado,6
+990,Semáforo roto causa trancón,transito,simulado,5
+991,Desayunando pan con queso,ninguno,simulado,4
+992,Voy al banco a pagar,ninguno,simulado,4
+993,Se me dañó la lavadora,ninguno,simulado,4
+994,Hoy toca limpiar el baño,ninguno,simulado,5
+995,"Hace frío, quiero café caliente",ninguno,simulado,5
+996,Compré galletas y jugo,ninguno,simulado,4
+997,Estoy viendo una serie nueva,ninguno,simulado,5
+998,Mi hermana llegó tarde,ninguno,simulado,4
+999,Voy a salir a caminar,ninguno,simulado,4
+1000,No hay agua en el barrio,ninguno,simulado,5
+1001,Escucho música mientras cocino,ninguno,simulado,4
+1002,"Estoy cansado, fue un día largo",ninguno,simulado,6
+1003,Voy a dormir temprano hoy,ninguno,simulado,5
+1004,No hay pan en la tienda,ninguno,simulado,5
+1005,Tengo hambre y nada hecho,ninguno,simulado,5
+1006,Quedé sin batería en el cel,ninguno,simulado,5
+1007,Mi perro rompió una almohada,ninguno,simulado,5
+1008,Hace calor y no corre aire,ninguno,simulado,5
+1009,Voy por una gaseosa,ninguno,simulado,4
+1010,Lavo los platos y descanso,ninguno,simulado,4
+1011,"Persona tirada en la plaza, no responde",ambulancia,simulado,7
+1012,Niña desmayada en la cancha del colegio,ambulancia,simulado,8
+1013,Un señor con herida abierta pide ayuda,ambulancia,simulado,8
+1014,Anciano sin reacción en la silla del parque,ambulancia,simulado,8
+1015,Se cayó un tipo y sangra por la frente,ambulancia,simulado,8
+1016,"Mujer embarazada se siente mal, piden médico",ambulancia,simulado,9
+1017,Joven con convulsiones en el bus,ambulancia,simulado,6
+1018,Una señora con dolor de pecho fuerte,ambulancia,simulado,7
+1019,Niño se golpeó la cabeza contra el piso,ambulancia,simulado,8
+1020,Hombre inconsciente en la acera,ambulancia,simulado,5
+1021,Persona sangrando tras accidente de moto,ambulancia,simulado,7
+1022,Chica se desmayó en la estación de tren,ambulancia,simulado,8
+1023,Gritan que alguien no respira,ambulancia,simulado,5
+1024,Un señor cayó del balcón,ambulancia,simulado,5
+1025,Muchacha con fiebre alta en el trabajo,ambulancia,simulado,8
+1026,Persona con ataque nervioso fuerte,ambulancia,simulado,6
+1027,Alguien se golpeó la pierna con un carro,ambulancia,simulado,8
+1028,Una señora mareada en la fila del bus,ambulancia,simulado,8
+1029,"Se pide ambulancia por radio, herido grave",ambulancia,simulado,8
+1030,"Niño con sangrado en la nariz, no para",ambulancia,simulado,9
+1031,Fuego saliendo del depósito de madera,bomberos,simulado,7
+1032,Olor a gas en la panadería del barrio,bomberos,simulado,8
+1033,Explosión en el taller de autos,bomberos,simulado,6
+1034,Casa con humo saliendo por la ventana,bomberos,simulado,7
+1035,Humo en el piso cinco del edificio,bomberos,simulado,6
+1036,Fuego en el carro frente al centro comercial,bomberos,simulado,9
+1037,Se incendia un basurero en el parque,bomberos,simulado,7
+1038,Chispa en el cableado del poste de luz,bomberos,simulado,7
+1039,Explosión pequeña en la cocina del local,bomberos,simulado,8
+1040,Fuego en lote baldío detrás de casas,bomberos,simulado,7
+1041,Sale humo de la fábrica abandonada,bomberos,simulado,7
+1042,Vecinos apagan incendio con agua,bomberos,simulado,6
+1043,Se escucha estallido dentro del taller,bomberos,simulado,7
+1044,Gas escapando del cilindro en el patio,bomberos,simulado,8
+1045,Fuego en cables de poste frente a escuela,bomberos,simulado,8
+1046,Llamas visibles desde la calle principal,bomberos,simulado,7
+1047,El horno explotó y hay fuego adentro,bomberos,simulado,8
+1048,Se quema la alfombra del apartamento,bomberos,simulado,7
+1049,Fuego bajo el puente del río,bomberos,simulado,6
+1050,Explosión de cilindro en taller mecánico,bomberos,simulado,8
+1051,Robaron una bicicleta en el parque,policia,simulado,6
+1052,Pelea fuerte en la esquina del bar,policia,simulado,7
+1053,Intentaron abrir un carro ajeno,policia,simulado,6
+1054,Se escuchan disparos cerca del barrio,policia,simulado,6
+1055,Hombre amenazando a otro con cuchillo,policia,simulado,7
+1056,Jóvenes rompiendo botellas en la calle,policia,simulado,7
+1057,Le arrebataron el bolso a una chica,policia,simulado,7
+1058,Mucho escándalo por pelea de pareja,policia,simulado,7
+1059,Grupo lanzando piedras a los carros,policia,simulado,7
+1060,Persona gritando ayuda tras un robo,policia,simulado,7
+1061,Se meten por la ventana de la casa,policia,simulado,7
+1062,Un tipo corriendo con mochila robada,policia,simulado,7
+1063,Dos tipos forcejeando en la esquina,policia,simulado,7
+1064,Le rompieron el vidrio al local,policia,simulado,6
+1065,Se escuchan gritos en el edificio,policia,simulado,6
+1066,Hombre sospechoso vigilando carros,policia,simulado,6
+1067,Intento de robo dentro del bus,policia,simulado,6
+1068,"Una señora pide ayuda, la empujaron",policia,simulado,7
+1069,Disturbios en el parque del barrio,policia,simulado,6
+1070,Amenaza con pistola a un joven,policia,simulado,6
+1071,Choque múltiple en la autopista central,transito,simulado,7
+1072,Camión varado bloqueando la vía,transito,simulado,6
+1073,Semáforo sin funcionar desde la mañana,transito,simulado,6
+1074,Trancón por choque de dos taxis,transito,simulado,6
+1075,Bus detenido bloquea carril rápido,transito,simulado,6
+1076,Moto derrapó y cayó al piso,transito,simulado,6
+1077,Tráfico detenido por obras nuevas,transito,simulado,6
+1078,Carro se estrelló contra un árbol,transito,simulado,6
+1079,Accidente leve pero nadie avanza,transito,simulado,6
+1080,Camión perdió carga en plena avenida,transito,simulado,7
+1081,Volqueta atascada en el túnel,transito,simulado,5
+1082,Semáforo parpadeando en el centro,transito,simulado,5
+1083,Choque en curva peligrosa de la vía,transito,simulado,6
+1084,Trancón por vehículo varado,transito,simulado,5
+1085,Moto accidentada frente al puente,transito,simulado,6
+1086,Carro dañado genera congestión,transito,simulado,5
+1087,Buses detenidos por protesta,transito,simulado,5
+1088,"Carro en contravía, casi choca",transito,simulado,6
+1089,Accidente con derrame de aceite,transito,simulado,6
+1090,Trancón largo hasta la rotonda,transito,simulado,6
+1091,Voy a lavar los platos,ninguno,simulado,4
+1092,"Hace calor, no quiero salir",ninguno,simulado,5
+1093,Estoy viendo un documental,ninguno,simulado,4
+1094,Voy a preparar café,ninguno,simulado,4
+1095,No tengo hambre ahorita,ninguno,simulado,4
+1096,Mi hermano trajo comida,ninguno,simulado,4
+1097,Hace rato no veo tele,ninguno,simulado,4
+1098,Me quedé dormido viendo series,ninguno,simulado,5
+1099,Compré frutas y verduras,ninguno,simulado,4
+1100,Estoy aburrido en casa,ninguno,simulado,4
+1101,Voy a salir a comprar pan,ninguno,simulado,5
+1102,Mucho ruido de carros hoy,ninguno,simulado,4
+1103,Tengo sueño pero sigo despierto,ninguno,simulado,5
+1104,Voy por hielo y refrescos,ninguno,simulado,4
+1105,No tengo señal de internet,ninguno,simulado,4
+1106,"Hice arroz, me quedó bueno",ninguno,simulado,5
+1107,Escucho lluvia fuerte afuera,ninguno,simulado,4
+1108,Mi gato duerme todo el día,ninguno,simulado,5
+1109,Voy a ver una peli,ninguno,simulado,4
+1110,Ya quiero que sea fin de semana,ninguno,simulado,6
+1111,Mi papá se cayó y no se levanta ayuda por favor,ambulancia,simulado,10
+1112,Hay un señor tirado en la calle parece que le dio algo,ambulancia,simulado,12
+1113,Mi mamá no respira bien llamé pero no contestan,ambulancia,simulado,9
+1114,Accidente en la autopista hay varios heridos,ambulancia,simulado,7
+1115,Se desmayó una señora en el supermercado,ambulancia,simulado,7
+1116,Necesito una ambulancia urgente mi hijo se cortó feo,ambulancia,simulado,9
+1117,Hubo un choque y hay gente sangrando,ambulancia,simulado,7
+1118,Creo que mi vecino tuvo un infarto,ambulancia,simulado,7
+1119,Una embarazada se siente mal en el bus,ambulancia,simulado,8
+1120,Alguien se ahogó en la piscina del club,ambulancia,simulado,8
+1121,Hay un niño convulsionando en el colegio,ambulancia,simulado,7
+1122,Se quemó toda la mano con aceite hirviendo,ambulancia,simulado,8
+1123,Mi abuelo se cayó de las escaleras y sangra mucho,ambulancia,simulado,10
+1124,Necesito ayuda hay un herido grave acá,ambulancia,simulado,7
+1125,Atropellaron a alguien frente al centro comercial,ambulancia,simulado,7
+1126,Se está incendiando una casa cerca del parque,bomberos,simulado,8
+1127,Hay humo saliendo del edificio de enfrente,bomberos,simulado,7
+1128,Huele horrible a gas en todo el barrio,bomberos,simulado,8
+1129,Explotó algo en la cocina del restaurante,bomberos,simulado,7
+1130,Se prendió fuego un carro en la avenida,bomberos,simulado,8
+1131,Están quemando basura y el humo es horrible,bomberos,simulado,8
+1132,Hay llamas saliendo del techo de esa casa,bomberos,simulado,8
+1133,Se incendió el bosque detrás del pueblo,bomberos,simulado,7
+1134,Huele a quemado en el edificio,bomberos,simulado,6
+1135,Hay fuego en el estacionamiento subterráneo,bomberos,simulado,6
+1136,Se prendió la cocina de mi casa,bomberos,simulado,7
+1137,Explosión en una fábrica hay mucho humo,bomberos,simulado,7
+1138,Están quemando llantas en la vía,bomberos,simulado,6
+1139,Hay un incendio forestal gigante,bomberos,simulado,5
+1140,Se prendió fuego un transformador,bomberos,simulado,5
+1141,Me están robando en este momento ayuda,policia,simulado,7
+1142,Hay una pelea con machetes en la esquina,policia,simulado,8
+1143,Entraron a robar a mi casa,policia,simulado,6
+1144,Están amenazando a mi familia,policia,simulado,5
+1145,Vi que están robando el almacén,policia,simulado,6
+1146,Hay un grupo peleando con armas,policia,simulado,6
+1147,Me quitaron el celular a la fuerza,policia,simulado,7
+1148,Están asaltando el banco de la esquina,policia,simulado,7
+1149,Hay disparos en mi barrio,policia,simulado,5
+1150,Un tipo está amenazando con un cuchillo,policia,simulado,7
+1151,Robaron mi carro hace un rato,policia,simulado,6
+1152,Hay vandalismo en el parque,policia,simulado,5
+1153,Están golpeando a alguien en la calle,policia,simulado,7
+1154,Vi a unos tipos forzando una puerta,policia,simulado,7
+1155,Hay disturbios frente a la alcaldía,policia,simulado,6
+1156,Choque fuerte en la intersección principal,transito,simulado,6
+1157,El semáforo está dañado y hay trancón,transito,simulado,7
+1158,Accidente de moto en la autopista,transito,simulado,6
+1159,Tres carros chocaron en el puente,transito,simulado,6
+1160,Hay un trancón enorme no se puede pasar,transito,simulado,9
+1161,Se volcó un camión en la vía,transito,simulado,7
+1162,Chocaron dos buses está bloqueada la calle,transito,simulado,7
+1163,El semáforo no funciona desde ayer,transito,simulado,6
+1164,Accidente con heridos en la carrera séptima,transito,simulado,7
+1165,No funcionan las luces del cruce,transito,simulado,6
+1166,Hay un carro varado en medio de la vía,transito,simulado,9
+1167,Choque múltiple por la lluvia,transito,simulado,5
+1168,Se cayó un árbol y tapa toda la calle,transito,simulado,9
+1169,Están chocando porque no hay semáforo,transito,simulado,6
+1170,Atasco total no se mueve nada,transito,simulado,6
+1171,Hola cómo estás todo bien,ninguno,simulado,5
+1172,Me gustó mucho la película de ayer,ninguno,simulado,7
+1173,Voy a comprar pan para el desayuno,ninguno,simulado,7
+1174,Hace mucho calor hoy,ninguno,simulado,4
+1175,Quedamos para almorzar mañana,ninguno,simulado,4
+1176,Mi perro está jugando en el jardín,ninguno,simulado,7
+1177,Terminé de leer ese libro que me prestaste,ninguno,simulado,8
+1178,Vamos al cine esta noche,ninguno,simulado,5
+1179,Feliz cumpleaños espero que la pases genial,ninguno,simulado,7
+1180,El tráfico está pesado pero voy llegando,ninguno,simulado,7
+1181,Gracias por la invitación fue muy chevere,ninguno,simulado,7
+1182,Mañana tengo reunión temprano,ninguno,simulado,4
+1183,Me encanta este restaurante,ninguno,simulado,4
+1184,Qué frío hace esta mañana,ninguno,simulado,5
+1185,Ya terminé la tarea,ninguno,simulado,4
+1186,Mi hermana tiene dos gatos y un perro,ambulancia,simulado,8
+1187,Una persona mayor se cayó en el andén,ambulancia,simulado,8
+1188,Hay alguien inconsciente en el parque,ambulancia,simulado,6
+1189,Mi vecina tiene un dolor de pecho muy fuerte,ambulancia,simulado,9
+1190,Se intoxicaron varias personas en la fiesta,ambulancia,simulado,7
+1191,Un niño se tragó algo y se está ahogando,ambulancia,simulado,9
+1192,Creo que a mi amigo le dio un derrame,ambulancia,simulado,9
+1193,Hay un trabajador que se cayó del andamio,ambulancia,simulado,9
+1194,Alguien perdió mucha sangre necesita ayuda ya,ambulancia,simulado,7
+1195,Una mujer está convulsionando en la tienda,ambulancia,simulado,7
+1196,Se quemó grave con químicos en la fábrica,ambulancia,simulado,8
+1197,Tiene una herida profunda en la pierna,ambulancia,simulado,7
+1198,No puede respirar creo que es asma,ambulancia,simulado,7
+1199,Le dio una crisis diabética y está temblando,ambulancia,simulado,8
+1200,Mordió un perro a un niño en el parque,ambulancia,simulado,9
+1201,Fuego en la cocina del restaurante japonés,bomberos,simulado,7
+1202,Hay chispas saliendo de un poste de luz,bomberos,simulado,8
+1203,Se incendió el monte cerca de las casas,bomberos,simulado,8
+1204,Está saliendo humo negro de una bodega,bomberos,simulado,7
+1205,Olor fuerte a gas en el segundo piso,bomberos,simulado,8
+1206,Las llamas llegaron hasta el techo,bomberos,simulado,6
+1207,Hay un cortocircuito con chispas y humo,bomberos,simulado,7
+1208,Se prendió fuego la tapicería del sofá,bomberos,simulado,7
+1209,Incendio en el sótano del edificio,bomberos,simulado,6
+1210,Explosión de gas en una panadería,bomberos,simulado,6
+1211,Humo espeso sale de las ventanas,bomberos,simulado,6
+1212,Se están quemando cables eléctricos,bomberos,simulado,5
+1213,Llamas enormes en el depósito de llantas,bomberos,simulado,7
+1214,Arde todo el tercer piso,bomberos,simulado,5
+1215,Hay fuego expandiéndose rápido por la escalera,bomberos,simulado,7
+1216,Me robaron el celular hace cinco minutos,policia,simulado,7
+1217,Hay vandalismo en los buses del paradero,policia,simulado,7
+1218,Están peleando con botellas afuera del bar,policia,simulado,7
+1219,Vi que forzaron la puerta del vecino,policia,simulado,7
+1220,Un tipo está amenazando gente con pistola,policia,simulado,7
+1221,Robaron la moto que estaba parqueada,policia,simulado,6
+1222,Hay gente destruyendo vidrios de negocios,policia,simulado,6
+1223,Escuché disparos cerca de mi casa,policia,simulado,6
+1224,Están robando en el parqueadero,policia,simulado,5
+1225,Me asaltaron cuando salía del banco,policia,simulado,6
+1226,Hay una riña con muchas personas,policia,simulado,6
+1227,Están vendiendo droga en la esquina,policia,simulado,6
+1228,Intentaron entrar a robar por la ventana,policia,simulado,7
+1229,Hay un tipo sospechoso merodeando las casas,policia,simulado,7
+1230,Destrozaron mi carro anoche,policia,simulado,4
+1231,Volcamiento de camión en la autopista norte,transito,simulado,7
+1232,No funciona el semáforo del centro,transito,simulado,6
+1233,Chocaron en cadena como cinco carros,transito,simulado,6
+1234,La vía está inundada no se puede pasar,transito,simulado,8
+1235,Hay un bus varado tapando todo el carril,transito,simulado,8
+1236,Choque entre taxi y moto,transito,simulado,5
+1237,Derrame de aceite en la carretera,transito,simulado,6
+1238,Se cayó la carga de un camión,transito,simulado,7
+1239,Accidente grave con varias víctimas,transito,simulado,5
+1240,Las señales están todas caídas,transito,simulado,5
+1241,No hay paso porque hay un hueco gigante,transito,simulado,8
+1242,Chocaron justo en la entrada del túnel,transito,simulado,7
+1243,Hay vidrios regados por todo el pavimento,transito,simulado,7
+1244,Se estrelló contra el separador,transito,simulado,5
+1245,Dos motos chocaron en la glorieta,transito,simulado,6
+1246,Qué rico ese café de la mañana,ninguno,simulado,7
+1247,Mañana es el partido importante,ninguno,simulado,5
+1248,Me llegó el paquete que pedí,ninguno,simulado,6
+1249,Están dando buen clima para el fin de semana,ninguno,simulado,9
+1250,Mi hijo sacó buenas notas este semestre,ninguno,simulado,7
+1251,Voy tarde pero ya casi llego,ninguno,simulado,6
+1252,Me encanta cocinar los domingos,ninguno,simulado,5
+1253,El concierto estuvo increíble anoche,ninguno,simulado,5
+1254,Nos vemos en la plaza a las cinco,ninguno,simulado,8
+1255,Compré unas flores para mi mamá,ninguno,simulado,6
+1256,Hoy es mi día libre por fin,ninguno,simulado,7
+1257,El jardín quedó hermoso con las plantas nuevas,ninguno,simulado,8
+1258,Me gusta caminar por el parque,ninguno,simulado,6
+1259,Ya pagué todas las cuentas del mes,ninguno,simulado,7
+1260,Voy a preparar pasta para la cena,ninguno,simulado,7
+1261,Una señora se desmayó en el metro,ambulancia,simulado,7
+1262,Hay un bebé con fiebre muy alta,ambulancia,simulado,7
+1263,Se cortó con vidrio y sangra muchísimo,ambulancia,simulado,7
+1264,Alguien tuvo un accidente de trabajo grave,ambulancia,simulado,7
+1265,Mi primo no puede mover el brazo después de la caída,ambulancia,simulado,11
+1266,Hay varios heridos después del choque,ambulancia,simulado,6
+1267,Una persona se electrocutó con un cable,ambulancia,simulado,7
+1268,Creo que tiene una fractura expuesta,ambulancia,simulado,6
+1269,Le picó algo y se le hinchó la cara,ambulancia,simulado,9
+1270,Está vomitando sangre necesita ayuda,ambulancia,simulado,5
+1271,Se golpeó la cabeza y está confundido,ambulancia,simulado,7
+1272,Tiene síntomas de envenenamiento,ambulancia,simulado,4
+1273,Una chica se desmayó en clase,ambulancia,simulado,6
+1274,El dolor de pecho es muy fuerte no aguanta,ambulancia,simulado,10
+1275,Está teniendo una reacción alérgica severa,ambulancia,simulado,6
+1276,Hay llamas saliendo de la ventana del segundo piso,bomberos,simulado,9
+1277,Humo negro sale de una fábrica,bomberos,simulado,6
+1278,Huele mucho a gas en el edificio,bomberos,simulado,7
+1279,Se incendió el cableado del poste,bomberos,simulado,6
+1280,Están ardiendo varios carros en el parqueadero,bomberos,simulado,7
+1281,Hay una explosión de cilindro de gas,bomberos,simulado,7
+1282,Se quema una montaña completa,bomberos,simulado,5
+1283,Fuego en el techo de paja,bomberos,simulado,6
+1284,Cortocircuito provocó un incendio,bomberos,simulado,4
+1285,Las llamas se propagaron a la casa vecina,bomberos,simulado,8
+1286,Arde un depósito de químicos,bomberos,simulado,5
+1287,Incendio en una gasolinera,bomberos,simulado,4
+1288,El humo es tóxico hay que evacuar,bomberos,simulado,7
+1289,Se prendió el tanque de combustible,bomberos,simulado,6
+1290,Hay fuego incontrolable en el almacén,bomberos,simulado,6
+1291,Me están amenazando por teléfono,policia,simulado,5
+1292,Vi que entraron a robar al supermercado,policia,simulado,7
+1293,Hay una pelea callejera con muchas personas,policia,simulado,7
+1294,Están rayando todas las paredes del barrio,policia,simulado,7
+1295,Robaron en la joyería del centro,policia,simulado,6
+1296,Un hombre golpeó a su esposa,policia,simulado,6
+1297,Hay gente armada en el parque,policia,simulado,6
+1298,Me robaron la billetera en el bus,policia,simulado,7
+1299,Están haciendo disturbios violentos,policia,simulado,4
+1300,Vi que secuestraron a alguien,policia,simulado,5
+1301,Hay hostigamiento constante del vecino,policia,simulado,5
+1302,Robaron todos los cables de la calle,policia,simulado,7
+1303,Están extorsionando a los comerciantes,policia,simulado,5
+1304,Hay alguien vendiendo cosas robadas,policia,simulado,5
+1305,Intentaron atracar a mi hermana,policia,simulado,5
+1306,Choque en la salida de la ciudad,transito,simulado,7
+1307,Se dañó el puente levadizo está bloqueado,transito,simulado,7
+1308,Hay una moto tirada en mitad de la vía,transito,simulado,9
+1309,Chocaron un taxi y un bus,transito,simulado,6
+1310,Está lloviendo y la gente choca mucho,transito,simulado,7
+1311,Camión perdió la carga en la curva,transito,simulado,7
+1312,No hay señalización en el desvío nuevo,transito,simulado,7
+1313,Se cayó un cable de alta tensión en la calle,transito,simulado,10
+1314,Accidente de tránsito con fuga,transito,simulado,5
+1315,Hay neblina espesa no se ve nada,transito,simulado,7
+1316,El puente está cerrado por mantenimiento,transito,simulado,6
+1317,Derrapó un carro en la curva,transito,simulado,6
+1318,Colisión frontal en la carretera,transito,simulado,5
+1319,Está bloqueada la entrada al barrio,transito,simulado,6
+1320,Hay un bache enorme que ya causó choques,transito,simulado,8
+1321,Feliz aniversario mi amor,ninguno,simulado,4
+1322,El partido empieza en media hora,ninguno,simulado,6
+1323,Me encanta este clima fresco,ninguno,simulado,5
+1324,Voy a sacar al perro,ninguno,simulado,5
+1325,Gracias por ayudarme con la mudanza,ninguno,simulado,6
+1326,El café está muy rico hoy,ninguno,simulado,6
+1327,Vamos a la playa el próximo fin de semana,ninguno,simulado,9
+1328,Compré verduras en el mercado,ninguno,simulado,5
+1329,Me gusta tu corte de pelo nuevo,ninguno,simulado,7
+1330,Hoy cociné arroz con pollo,ninguno,simulado,5
+1331,Qué bonito amanecer,ninguno,simulado,3
+1332,Llegué a la casa ya,ninguno,simulado,5
+1333,El bebé ya está dormido,ninguno,simulado,5
+1334,Voy a estudiar para el examen,ninguno,simulado,6
+1335,Me llamó mi mamá hace rato,ninguno,simulado,6
+1336,Alguien se está ahogando en la piscina,ambulancia,simulado,7
+1337,Mi esposo tiene un dolor insoportable en el pecho,ambulancia,simulado,9
+1338,Hay una persona atrapada bajo escombros,ambulancia,simulado,6
+1339,Se quebró la pierna jugando fútbol,ambulancia,simulado,6
+1340,Una niña se tragó una moneda,ambulancia,simulado,6
+1341,Está sangrando mucho de la nariz,ambulancia,simulado,6
+1342,Alguien perdió el conocimiento en el gimnasio,ambulancia,simulado,7
+1343,Mi abuelo no responde y respira raro,ambulancia,simulado,7
+1344,Se quemó con agua hirviendo todo el brazo,ambulancia,simulado,8
+1345,Tiene convulsiones y no para,ambulancia,simulado,5
+1346,Le dio una crisis de ansiedad muy fuerte,ambulancia,simulado,8
+1347,Hay un herido de bala,ambulancia,simulado,5
+1348,Se cayó del caballo y no se mueve,ambulancia,simulado,8
+1349,Está inconsciente después de un golpe,ambulancia,simulado,6
+1350,Creo que se intoxicó con algo,ambulancia,simulado,6
+1351,Incendio en la cocina no puedo apagarlo,bomberos,simulado,7
+1352,Sale humo del garaje de mi vecino,bomberos,simulado,7
+1353,Hay chispas en el medidor de luz,bomberos,simulado,7
+1354,Se prendió fuego un basurero,bomberos,simulado,5
+1355,Arde el bosque al lado de la carretera,bomberos,simulado,8
+1356,Explotó el tanque de gas del camión,bomberos,simulado,7
+1357,Hay llamas en el ático,bomberos,simulado,5
+1358,Se incendió una bodega con materiales inflamables,bomberos,simulado,7
+1359,Huele a plástico quemado en todo el edificio,bomberos,simulado,8
+1360,Hay fuego en el transformador eléctrico,bomberos,simulado,6
+1361,Se quema un lote con basura,bomberos,simulado,6
+1362,Llamas en el cuarto de máquinas,bomberos,simulado,6
+1363,Humo saliendo del motor del carro,bomberos,simulado,6
+1364,Se incendió la cortina cerca de la estufa,bomberos,simulado,8
+1365,Hay fuego en el cableado del edificio,bomberos,simulado,7
+1366,Robaron en mi apartamento mientras no estaba,policia,simulado,7
+1367,Hay disturbios frente al estadio,policia,simulado,5
+1368,Vi a alguien forzando cajeros automáticos,policia,simulado,6
+1369,Están golpeando a un señor en el callejón,policia,simulado,8
+1370,Me siguieron hasta la casa,policia,simulado,5
+1371,Hay gente tirando piedras a los carros,policia,simulado,7
+1372,Intentaron secuestrar a mi hijo,policia,simulado,5
+1373,Escuché gritos de auxilio del vecino,policia,simulado,6
+1374,Hay alguien merodeando con actitud sospechosa,policia,simulado,6
+1375,Me amenazaron con un arma,policia,simulado,5
+1376,Están asaltando en el cajero,policia,simulado,5
+1377,Vi que maltrataron a un animal,policia,simulado,6
+1378,Hay una banda robando casas del sector,policia,simulado,7
+1379,Destrozaron el negocio anoche,policia,simulado,4
+1380,Hay personas peleando con machetes y palos,policia,simulado,7
+1381,Choque de cuatro vehículos en la intersección,transito,simulado,7
+1382,El semáforo se quedó en rojo permanente,transito,simulado,7
+1383,Hay aceite derramado en toda la vía,transito,simulado,7
+1384,Se volcó un bus lleno de pasajeros,transito,simulado,7
+1385,Accidente entre camión y carro particular,transito,simulado,6
+1386,Hay un árbol caído bloqueando la carretera,transito,simulado,7
+1387,Chocaron contra el poste de luz,transito,simulado,6
+1388,Está inundada la vía principal,transito,simulado,5
+1389,Hay escombros en medio de la autopista,transito,simulado,7
+1390,Se rompió el pavimento y hay un crater,transito,simulado,8
+1391,Choque múltiple por niebla densa,transito,simulado,5
+1392,Hay una moto accidentada sin señalización,transito,simulado,6
+1393,El puente tiene grietas peligrosas,transito,simulado,5
+1394,Colisión en la rotonda principal,transito,simulado,5
+1395,No funcionan las luces de la zona escolar,transito,simulado,8
+1396,Qué linda foto subiste,ninguno,simulado,4
+1397,Me voy a dormir temprano hoy,ninguno,simulado,6
+1398,Terminé el proyecto del trabajo,ninguno,simulado,5
+1399,Vamos a cenar pizza esta noche,ninguno,simulado,6
+1400,El bebé ya comió todo,ninguno,simulado,5
+1401,Hace mucho sol afuera,ninguno,simulado,4
+1402,Voy camino a tu casa,ninguno,simulado,5
+1403,Me gusta escuchar música mientras cocino,ninguno,simulado,6
+1404,El gato está durmiendo en el sofá,ninguno,simulado,7
+1405,Felicidades por tu ascenso,ninguno,simulado,4
+1406,Voy a lavar el carro mañana,ninguno,simulado,6
+1407,Me encantó la serie que recomendaste,ninguno,simulado,6
+1408,Hoy es un día perfecto para salir,ninguno,simulado,7
+1409,Ya llegó el pedido del almuerzo,ninguno,simulado,6
+1410,Gracias por el regalo estuvo hermoso,ninguno,simulado,6
+1411,Mi hijo se cayó del columpio y no mueve el brazo,ambulancia,simulado,11
+1412,Hay una persona con convulsiones en el centro comercial,ambulancia,simulado,9
+1413,Se atragantó con comida y no puede respirar,ambulancia,simulado,8
+1414,Tiene un dolor abdominal terrible y vomita,ambulancia,simulado,7
+1415,Una embarazada está sangrando mucho,ambulancia,simulado,5
+1416,Se electrocutó arreglando algo,ambulancia,simulado,4
+1417,Hay un accidentado en moto consciente pero sangrando,ambulancia,simulado,8
+1418,Mi mamá se resbaló y no puede levantarse,ambulancia,simulado,8
+1419,Creo que tuvo un ataque al corazón,ambulancia,simulado,7
+1420,Se cortó profundo con una sierra,ambulancia,simulado,6
+1421,Tiene una hemorragia que no para,ambulancia,simulado,6
+1422,Un obrero se cayó del segundo piso,ambulancia,simulado,7
+1423,Está teniendo un ataque epiléptico,ambulancia,simulado,5
+1424,Se quemó con químicos industriales,ambulancia,simulado,5
+1425,Hay un ciclista atropellado en la ciclovía,ambulancia,simulado,7
+1426,Se incendió el apartamento del cuarto piso,bomberos,simulado,7
+1427,Hay un escape de gas muy fuerte,bomberos,simulado,7
+1428,Fuego en el motor de un autobús,bomberos,simulado,7
+1429,Se está quemando el parque infantil,bomberos,simulado,6
+1430,Humo negro sale de la chimenea industrial,bomberos,simulado,7
+1431,Cortocircuito en el cuarto de servidores,bomberos,simulado,6
+1432,Se prendió fuego el horno de la pizzería,bomberos,simulado,8
+1433,Hay llamas en el tejado de zinc,bomberos,simulado,7
+1434,Incendio en el almacén de pinturas,bomberos,simulado,6
+1435,Explotó algo en el laboratorio químico,bomberos,simulado,6
+1436,Se quema toda la cocina del local,bomberos,simulado,7
+1437,Hay fuego en los cables del ascensor,bomberos,simulado,7
+1438,Arde el depósito de madera,bomberos,simulado,5
+1439,Se incendió por un corto en el aire acondicionado,bomberos,simulado,9
+1440,Humo espeso en el sótano del hospital,bomberos,simulado,7
+1441,Me están robando mientras hablo,policia,simulado,5
+1442,Hay vandalismo en las estatuas del parque,policia,simulado,7
+1443,Escuché varios disparos cerca,policia,simulado,5
+1444,Están rompiendo vidrios de locales comerciales,policia,simulado,6
+1445,Vi que golpearon a alguien para robarle,policia,simulado,7
+1446,Hay una pelea masiva en la discoteca,policia,simulado,7
+1447,Robaron la moto de mi hermano,policia,simulado,6
+1448,Intentaron entrar a la fuerza a mi casa,policia,simulado,8
+1449,Hay personas sospechosas rondando el colegio,policia,simulado,6
+1450,Me amenazaron por redes sociales,policia,simulado,5
+1451,Están extorsionando a mi familia,policia,simulado,5
+1452,Vi que vendían drogas a menores,policia,simulado,6
+1453,Hay disturbios violentos en la manifestación,policia,simulado,6
+1454,Robaron en la gasolinera,policia,simulado,4
+1455,Están destruyendo propiedad pública,policia,simulado,4
+1456,Choque de frente entre dos camionetas,transito,simulado,6
+1457,El semáforo parpadea y confunde a los conductores,transito,simulado,8
+1458,Hay un camión volcado con carga peligrosa,transito,simulado,7
+1459,Accidente de bus escolar,transito,simulado,4
+1460,Se cayó un cable de internet en la vía,transito,simulado,9
+1461,Chocaron y hay combustible derramado,transito,simulado,5
+1462,La ciclovía está obstruida por escombros,transito,simulado,6
+1463,Hay vidrios en toda la carretera,transito,simulado,6
+1464,Se estrelló contra el separador central,transito,simulado,6
+1465,Accidente de tráiler en la subida,transito,simulado,6
+1466,No hay señales después de la construcción,transito,simulado,7
+1467,Choque en el peaje,transito,simulado,4
+1468,Hay una alcantarilla abierta sin señalizar,transito,simulado,6
+1469,Colisión entre moto y bicicleta,transito,simulado,5
+1470,El puente está agrietado y peligroso,transito,simulado,6
